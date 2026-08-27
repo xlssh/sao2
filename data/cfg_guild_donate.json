@@ -1,0 +1,5 @@
+[
+{"type":1,"consumeItemId":1001,"consumeItemIdAmount":20000,"getContributeAmount":100,"getGuildFundAmount":200},
+{"type":2,"consumeItemId":1002,"consumeItemIdAmount":20,"getContributeAmount":200,"getGuildFundAmount":420},
+{"type":3,"consumeItemId":1002,"consumeItemIdAmount":100,"getContributeAmount":500,"getGuildFundAmount":2200}
+]

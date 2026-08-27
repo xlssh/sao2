@@ -1,0 +1,12 @@
+[
+{"recordId":1,"minLevel":30,"maxLevel":39,"enhanceRatios":[0.35,0.8,0.64,0.8,0.64,8,0,5,8,24.22,20,10]},
+{"recordId":2,"minLevel":40,"maxLevel":49,"enhanceRatios":[0.66,1.2,1.5,1.2,1.5,12,20,10,20,25,40,20]},
+{"recordId":3,"minLevel":50,"maxLevel":59,"enhanceRatios":[1.02,1.5,2.3,1.5,2.3,20,30,15,30,45.37,60,30]},
+{"recordId":4,"minLevel":60,"maxLevel":69,"enhanceRatios":[1.35,1.8,3,1.8,3,30,40,20,40,63.88,90,45]},
+{"recordId":5,"minLevel":70,"maxLevel":74,"enhanceRatios":[2.14,2.5,4.5,2.5,4.5,30,50,30,55,87.56,135,75]},
+{"recordId":6,"minLevel":75,"maxLevel":80,"enhanceRatios":[2.52,3.2,5,3.2,5,30,60,35,70,95.11,175,90]},
+{"recordId":7,"minLevel":81,"maxLevel":85,"enhanceRatios":[3.12,4.3,5.8,4.3,5.8,30,70,40,90,109.32,210,105]},
+{"recordId":8,"minLevel":86,"maxLevel":90,"enhanceRatios":[3.68,5.6,7,5.6,7,30,80,50,100,125.63,220,110]},
+{"recordId":9,"minLevel":91,"maxLevel":95,"enhanceRatios":[4.08,6.1,8,6.1,8,30,90,60,120,135.63,230,115]},
+{"recordId":10,"minLevel":96,"maxLevel":999,"enhanceRatios":[4.68,6.8,8.8,6.8,8.8,30,100,70,130,145.63,240,120]}
+]

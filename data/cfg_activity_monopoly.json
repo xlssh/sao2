@@ -1,0 +1,22 @@
+[
+{"recordId":101,"cfgActivityTemplateId":310002,"icon":101,"event":1,"eventType":1,"eventValue":2,"cfgItemId":0,"amount":0,"weight":20,"tag":0,"name":"UP","desc":"2x Next Reward"},
+{"recordId":102,"cfgActivityTemplateId":310002,"icon":102,"event":2,"eventType":1,"eventValue":3,"cfgItemId":0,"amount":0,"weight":10,"tag":0,"name":"UP","desc":"3x Next Reward"},
+{"recordId":103,"cfgActivityTemplateId":310002,"icon":103,"event":3,"eventType":1,"eventValue":10,"cfgItemId":0,"amount":0,"weight":1,"tag":1,"name":"UP","desc":"10x Next Reward"},
+{"recordId":104,"cfgActivityTemplateId":310002,"icon":601,"event":4,"eventType":2,"eventValue":0,"cfgItemId":2815,"amount":5,"weight":80,"tag":0,"name":"Aincrad · Summer Crystal","desc":"Obtained Aincrad · Summer Crystal*5"},
+{"recordId":105,"cfgActivityTemplateId":310002,"icon":601,"event":5,"eventType":2,"eventValue":0,"cfgItemId":2815,"amount":10,"weight":20,"tag":0,"name":"Aincrad · Summer Crystal","desc":"Obtained Aincrad · Summer Crystal*10"},
+{"recordId":106,"cfgActivityTemplateId":310002,"icon":601,"event":6,"eventType":2,"eventValue":0,"cfgItemId":2815,"amount":20,"weight":10,"tag":0,"name":"Aincrad · Summer Crystal","desc":"Obtained Aincrad · Summer Crystal*20"},
+{"recordId":107,"cfgActivityTemplateId":310002,"icon":301,"event":7,"eventType":3,"eventValue":0,"cfgItemId":2703,"amount":1,"weight":20,"tag":0,"name":"Battle","desc":"Win the Battle obtain 1 UR Emblem, Loss the Battle obtain nothing"},
+{"recordId":108,"cfgActivityTemplateId":310002,"icon":401,"event":8,"eventType":4,"eventValue":0,"cfgItemId":40001,"amount":1,"weight":80,"tag":0,"name":"Chest","desc":"Randomly obtain 1 Reward"},
+{"recordId":109,"cfgActivityTemplateId":310002,"icon":402,"event":9,"eventType":4,"eventValue":0,"cfgItemId":40002,"amount":1,"weight":10,"tag":1,"name":"Super Chest","desc":"Randomly obtain 1 Super Reward"},
+{"recordId":110,"cfgActivityTemplateId":310002,"icon":501,"event":99,"eventType":5,"eventValue":0,"cfgItemId":2815,"amount":200,"weight":0,"tag":0,"name":"Terminal","desc":"Obtained Aincrad · Summer Crystal*200"},
+{"recordId":201,"cfgActivityTemplateId":320002,"icon":101,"event":1,"eventType":1,"eventValue":2,"cfgItemId":0,"amount":0,"weight":20,"tag":0,"name":"UP","desc":"2x Next Reward"},
+{"recordId":202,"cfgActivityTemplateId":320002,"icon":102,"event":2,"eventType":1,"eventValue":3,"cfgItemId":0,"amount":0,"weight":10,"tag":0,"name":"UP","desc":"3x Next Reward"},
+{"recordId":203,"cfgActivityTemplateId":320002,"icon":103,"event":3,"eventType":1,"eventValue":10,"cfgItemId":0,"amount":0,"weight":1,"tag":1,"name":"UP","desc":"10x Next Reward"},
+{"recordId":204,"cfgActivityTemplateId":320002,"icon":601,"event":4,"eventType":2,"eventValue":0,"cfgItemId":2780,"amount":5,"weight":80,"tag":0,"name":"Chocolate","desc":"Obtained Chocolate*5"},
+{"recordId":205,"cfgActivityTemplateId":320002,"icon":601,"event":5,"eventType":2,"eventValue":0,"cfgItemId":2780,"amount":10,"weight":20,"tag":0,"name":"Chocolate","desc":"Obtained Chocolate*10"},
+{"recordId":206,"cfgActivityTemplateId":320002,"icon":601,"event":6,"eventType":2,"eventValue":0,"cfgItemId":2780,"amount":20,"weight":10,"tag":0,"name":"Chocolate","desc":"Obtained Chocolate*20"},
+{"recordId":207,"cfgActivityTemplateId":320002,"icon":301,"event":7,"eventType":3,"eventValue":0,"cfgItemId":2703,"amount":1,"weight":20,"tag":0,"name":"Battle","desc":"Win the Battle obtain 1 UR Emblem, Loss the Battle obtain nothing"},
+{"recordId":208,"cfgActivityTemplateId":320002,"icon":401,"event":8,"eventType":4,"eventValue":0,"cfgItemId":40001,"amount":1,"weight":80,"tag":0,"name":"Chest","desc":"Randomly obtain 1 Reward"},
+{"recordId":209,"cfgActivityTemplateId":320002,"icon":402,"event":9,"eventType":4,"eventValue":0,"cfgItemId":40002,"amount":1,"weight":10,"tag":1,"name":"Super Chest","desc":"Randomly obtain 1 Super Reward"},
+{"recordId":210,"cfgActivityTemplateId":320002,"icon":501,"event":99,"eventType":5,"eventValue":0,"cfgItemId":2780,"amount":200,"weight":0,"tag":0,"name":"Terminal","desc":"Obtained Chocolate*200"}
+]

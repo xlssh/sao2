@@ -1,0 +1,5 @@
+[
+{"ringType":1,"quality":3,"icon":1,"attrs":[5000,0,0,0,0,0,0,0,0,0,0,0],"attrGrows":[250,0,0,0,0,0,0,0,0,0,0,0],"name":"Silver Wedding Ring","desc":"Witness the ceremony of love, whole team attribute increased"},
+{"ringType":2,"quality":4,"icon":2,"attrs":[5000,0,2800,0,2800,0,0,0,0,0,0,0],"attrGrows":[250,0,140,0,140,0,0,0,0,0,0,0],"name":"Golden Wedding Ring","desc":"Witness the ceremony of love, whole team attribute increased"},
+{"ringType":3,"quality":5,"icon":3,"attrs":[5000,1600,2800,1600,2800,0,0,0,0,0,0,0],"attrGrows":[250,80,140,80,140,0,0,0,0,0,0,0],"name":"Diamond Wedding Ring","desc":"Witness the ceremony of love, whole team attribute increased"}
+]

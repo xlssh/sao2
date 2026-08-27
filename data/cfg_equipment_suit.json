@@ -1,0 +1,14 @@
+[
+{"flag":1,"condition":2,"attrType":1,"attrPercent":0.15,"attrValue":0,"name":"Evergreen Set","desc":"HP+15%"},
+{"flag":2,"condition":4,"attrType":2,"attrPercent":0.35,"attrValue":0,"name":"Fiery Blade Set","desc":"ATK+35%"},
+{"flag":3,"condition":2,"attrType":3,"attrPercent":0.15,"attrValue":0,"name":"Huge Rock Set","desc":"DEF+15%"},
+{"flag":4,"condition":4,"attrType":4,"attrPercent":0.35,"attrValue":0,"name":"Seal Devil Set","desc":"INT+35%"},
+{"flag":5,"condition":2,"attrType":5,"attrPercent":0.15,"attrValue":0,"name":"Mirror World Set","desc":"RES+15%"},
+{"flag":6,"condition":4,"attrType":6,"attrPercent":0,"attrValue":180,"name":"Calm Mind Set","desc":"Crit+18%"},
+{"flag":7,"condition":2,"attrType":7,"attrPercent":0,"attrValue":240,"name":"Madman's Set","desc":"Crit DMG+24%"},
+{"flag":8,"condition":4,"attrType":8,"attrPercent":0,"attrValue":240,"name":"Battle Set","desc":"Peneration+24%"},
+{"flag":9,"condition":2,"attrType":9,"attrPercent":0,"attrValue":120,"name":"Ghost Samurai Set","desc":"Block+12%"},
+{"flag":10,"condition":4,"attrType":10,"attrPercent":0.25,"attrValue":0,"name":"Kamaitachi Set","desc":"SPD+25%"},
+{"flag":11,"condition":2,"attrType":11,"attrPercent":0,"attrValue":500,"name":"Marksman Set","desc":"HIT+500"},
+{"flag":12,"condition":2,"attrType":12,"attrPercent":0,"attrValue":500,"name":"Shadow Dancer Set","desc":"DODGE+1000"}
+]

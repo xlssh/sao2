@@ -1,0 +1,8 @@
+[
+{"type":1,"name":"House","desc":"Players can host wedding in the House"},
+{"type":2,"name":"Pond","desc":"Higher level Pond means there are more types of fishes in the Pond"},
+{"type":3,"name":"Garden","desc":"Higher level Garden means shorter planting time for flowers"},
+{"type":4,"name":"Mine","desc":"Higher level Mine means more types of minerals available for digging"},
+{"type":5,"name":"Farm","desc":"Higher level Farm means shorter hatching time for pets"},
+{"type":6,"name":"Waterfall","desc":"Players can train under the waterfall"}
+]

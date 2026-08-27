@@ -1,0 +1,11 @@
+[
+{"attrType":1,"name":"HP Training","desc":"Increase HP for every deployed hero","baseAttrValue":60,"baseCostValue":30},
+{"attrType":2,"name":"Attack Training","desc":"Increase ATK for every deployed hero","baseAttrValue":30,"baseCostValue":30},
+{"attrType":3,"name":"Defense Training","desc":"Increase DEF for every deployed hero","baseAttrValue":21,"baseCostValue":30},
+{"attrType":4,"name":"INT Training","desc":"Increase INT for every deployed hero","baseAttrValue":30,"baseCostValue":30},
+{"attrType":5,"name":"RES Training","desc":"Increase RES for every deployed hero","baseAttrValue":21,"baseCostValue":30},
+{"attrType":6,"name":"Weakness Detection","desc":"Increase Crit for every deployed hero","baseAttrValue":1,"baseCostValue":50},
+{"attrType":7,"name":"Strength Training","desc":"Increase Crit DMG for every deployed hero","baseAttrValue":4,"baseCostValue":30},
+{"attrType":8,"name":"Peneration Training","desc":"Increase Penetration for every deployed hero","baseAttrValue":1,"baseCostValue":30},
+{"attrType":9,"name":"Block Training","desc":"Increase Block for every deployed hero","baseAttrValue":1,"baseCostValue":30}
+]

@@ -1,0 +1,12 @@
+[
+{"attrType":2,"trainType":2,"baseValues":[10,30],"goodValues":[31,40],"greatValues":[41,50]},
+{"attrType":4,"trainType":2,"baseValues":[10,30],"goodValues":[31,40],"greatValues":[41,50]},
+{"attrType":6,"trainType":2,"baseValues":[1,20],"goodValues":[21,30],"greatValues":[31,35]},
+{"attrType":7,"trainType":2,"baseValues":[1,40],"goodValues":[41,60],"greatValues":[61,80]},
+{"attrType":8,"trainType":2,"baseValues":[10,30],"goodValues":[31,40],"greatValues":[41,50]},
+{"attrType":10,"trainType":2,"baseValues":[1,50],"goodValues":[51,80],"greatValues":[81,100]},
+{"attrType":1,"trainType":3,"baseValues":[10,40],"goodValues":[41,50],"greatValues":[51,60]},
+{"attrType":3,"trainType":3,"baseValues":[10,30],"goodValues":[31,40],"greatValues":[41,50]},
+{"attrType":5,"trainType":3,"baseValues":[10,30],"goodValues":[31,40],"greatValues":[41,50]},
+{"attrType":9,"trainType":3,"baseValues":[10,30],"goodValues":[31,40],"greatValues":[41,50]}
+]
