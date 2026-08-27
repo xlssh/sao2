@@ -1,0 +1,12 @@
+[
+{"cfgId":81001,"icon":81001,"price":6,"passiveItems":[81001],"attrs":[0,15,0,15,0,0,0,0,0,0,0,0],"name":"Blood Pact Guardianship","desc":"ATK +15, INT +15, Lifesteal +30%. When the HP is lower than 50%, gain a shield equal to 30% of the maximum HP and Lifesteal +30%."},
+{"cfgId":81002,"icon":81002,"price":6,"passiveItems":[81002],"attrs":[0,15,0,15,0,0,0,0,0,0,0,0],"name":"Shadow Rejuvenation","desc":"ATK +15, INT +15, gain an extra 15 Lps at the beginning of each round."},
+{"cfgId":81003,"icon":81003,"price":6,"passiveItems":[81003],"attrs":[750,0,0,0,0,0,0,0,0,0,0,0],"name":"Furnace","desc":"HP +750, with an additional 15% of the maximum HP."},
+{"cfgId":81004,"icon":81004,"price":6,"passiveItems":[81004],"attrs":[150,0,15,0,15,0,0,0,0,0,0,0],"name":"Defensive Body","desc":"HP +150, DEF +15, RES +15, Damage Reduction +30%."},
+{"cfgId":81005,"icon":81005,"price":6,"passiveItems":[81005],"attrs":[0,30,0,0,0,150,100,0,0,0,0,0],"name":"Attack Awakening","desc":"ATK +30, Crit +15%, Crit Damage +15%."},
+{"cfgId":81006,"icon":81006,"price":6,"passiveItems":[81006],"attrs":[0,0,0,30,0,150,100,0,0,0,0,0],"name":"Wisdom Enlightenment","desc":"INT +30, Crit +15%, Crit Damage +15%."},
+{"cfgId":81007,"icon":81007,"price":6,"passiveItems":[81007],"attrs":[0,0,0,45,0,0,0,0,0,0,0,0],"name":"Codex Blade","desc":"INT +45, Damage Bonus +15%."},
+{"cfgId":81008,"icon":81008,"price":6,"passiveItems":[81008],"attrs":[0,60,0,0,0,0,0,0,0,0,0,0],"name":"Blade Slash","desc":"ATK +60, Damage Bonus +12%."},
+{"cfgId":81009,"icon":81009,"price":6,"passiveItems":[81009],"attrs":[0,0,60,0,0,0,0,0,0,0,0,0],"name":"Solid Body","desc":"DEF +60, with an additional 5% of the maximum HP."},
+{"cfgId":81010,"icon":81010,"price":6,"passiveItems":[81010],"attrs":[0,0,0,0,60,0,0,0,0,0,0,0],"name":"RES Realm","desc":"RES +60, with an additional 5% of the maximum HP."}
+]

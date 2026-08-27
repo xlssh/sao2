@@ -1,0 +1,63 @@
+# Dependency directories
+/node_modules/
+
+# Production build outputs
+/dist/
+
+# Auto-synchronized duplicate files inside public data
+public/data/
+
+# Ignore the entire reference client JS folder
+game_client_immutable/
+
+# Ignore local conversation memory artifacts
+private_datamining_memory.md
+
+# Local configuration and system logs
+.DS_Store
+.env*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ----------------------------------------------------
+# JSON DATAMINING ASSETS CONFIGURATION
+# ----------------------------------------------------
+# Ignore all raw JSON files ONLY in the project root
+/cfg_*.json
+
+# Explicitly unignore ONLY the 27 JSON configs that our React app consumes:
+!cfg_hero.json
+!cfg_item.json
+!cfg_skill_active.json
+!cfg_skill_passive.json
+!cfg_activity.json
+!cfg_activity_template.json
+!cfg_equipment.json
+!cfg_equipment_suit.json
+!cfg_smithy_forge.json
+!cfg_gacha.json
+!cfg_strategy_hero.json
+!cfg_strategy_flag.json
+!cfg_strategy_ratio.json
+!cfg_boss.json
+!cfg_quest.json
+!cfg_quest_vitality.json
+!cfg_homeland_building.json
+!cfg_homeland_building_level.json
+!cfg_welfare_code.json
+!cfg_pet.json
+!cfg_pet_step.json
+!cfg_vip.json
+!cfg_shrine.json
+!cfg_shrine_relic.json
+!cfg_trial.json
+!cfg_exam.json
+!cfg_mail.json
+!cfg_guild_tech.json
+!cfg_activity_monopoly.json
+!cfg_gear_star.json
+!cfg_gear_level.json
+!cfg_shop.json
+!cfg_gacha_store.json
+!cfg_guild_donate.json

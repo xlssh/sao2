@@ -1,0 +1,22 @@
+[
+{"id":1,"keyName":"staminaBuyCount","desc":"Daily can purchase Action Points {0} times"},
+{"id":2,"keyName":"silverBuyCount","desc":"Daily can purchase Cor {0} times"},
+{"id":3,"keyName":"arenaBuyCount","desc":"Daily can purchase Arena challenges {0} times"},
+{"id":4,"keyName":"timedArenaCount","desc":"Daily can challenge Timed Arena {0} times"},
+{"id":5,"keyName":"conquestPlus","desc":"Rewards of Clearing Front Line improve 30%"},
+{"id":6,"keyName":"challengePlus","desc":"Rewards of Extreme Trail improve 30%"},
+{"id":7,"keyName":"trialPlus","desc":"Rewards of Mats, Cor and EXP Trail improve 10%"},
+{"id":8,"keyName":"personalBossCount","desc":"Daily can challenge Individual BOSS {0} times"},
+{"id":9,"keyName":"fetterRaidCount","desc":"Daily can challenge Shard Dungeons {0} times"},
+{"id":10,"keyName":"mazeAssistCount","desc":"Daily can get Assistant Reward {0} times"},
+{"id":11,"keyName":"friendCount","desc":"Can have {0} friends"},
+{"id":12,"keyName":"loopQuestDiscount","desc":"Cost of Cycle Quest reduce 20%"},
+{"id":13,"keyName":"trialPlus","desc":"Rewards of Mats, Cor and EXP Trail improve 20%"},
+{"id":14,"keyName":"trialPlus","desc":"Rewards of Mats, Cor and EXP Trail improve 30%"},
+{"id":15,"keyName":"talentClearDiscount","desc":"Cost of clearing Talent CD reduce 20%"},
+{"id":16,"keyName":"guildTechClearDiscount","desc":"Cost of clearing Guild Technology CD reduce 20%"},
+{"id":17,"keyName":"guildCreateEnable","desc":"Can build a Guild"},
+{"id":18,"keyName":"","desc":"Arena/Material Trial/Gold Trial/EXP Trial/Time Limited Arena/Personal Boss can skip battle"},
+{"id":19,"keyName":"","desc":"Swordsman Trial/Individual Trial/Clearing Frontline/Extreme Challenge/Guild Boss can skip battle"},
+{"id":20,"keyName":"examBattleCount","desc":"Daily can challenge Sowrdsman Trial {0} times"}
+]

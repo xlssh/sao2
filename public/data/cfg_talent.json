@@ -1,0 +1,11 @@
+[
+{"cfgTalentId":1,"attrType":1,"icon":1,"baseAttrValue":60,"name":"Destiny","desc":"Increase HP"},
+{"cfgTalentId":2,"attrType":2,"icon":2,"baseAttrValue":30,"name":"Twin Blades","desc":"Increase ATK"},
+{"cfgTalentId":3,"attrType":3,"icon":3,"baseAttrValue":21,"name":"Iron Body","desc":"Increase DEF"},
+{"cfgTalentId":4,"attrType":4,"icon":4,"baseAttrValue":30,"name":"Resourcefulness","desc":"Increase Mana DMG"},
+{"cfgTalentId":5,"attrType":5,"icon":5,"baseAttrValue":21,"name":"Logistics","desc":"Increase Mana DEF"},
+{"cfgTalentId":6,"attrType":10,"icon":6,"baseAttrValue":10,"name":"Agility","desc":"Increase SPD"},
+{"cfgTalentId":7,"attrType":8,"icon":7,"baseAttrValue":1,"name":"Sunder","desc":"Increase Penetration"},
+{"cfgTalentId":8,"attrType":9,"icon":8,"baseAttrValue":1,"name":"Foresight","desc":"Increase Block"},
+{"cfgTalentId":9,"attrType":7,"icon":9,"baseAttrValue":5,"name":"Forceful","desc":"Increase Crit DMG"}
+]

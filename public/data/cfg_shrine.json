@@ -1,0 +1,5 @@
+[
+{"cfgShrineId":1,"passives":[6001,6002,6003,6004,6005],"activeLevels":[1,4,7,11,15],"name":"Battle Core","desc":"Relic activated Battle Core Module"},
+{"cfgShrineId":2,"passives":[6006,6007,6008,6009,6010],"activeLevels":[1,4,7,11,15],"name":"Healing Core","desc":"Relic activated Healing Core Module"},
+{"cfgShrineId":3,"passives":[6011,6012,6013,6014,6015],"activeLevels":[1,4,7,11,15],"name":"Defense Core","desc":"Relic activated Defense Core Module"}
+]

@@ -1,0 +1,7 @@
+[
+{"position":9,"name":"Guild Leader","leave":false,"dismiss":true,"approve":true,"appoint":true,"kick":true,"transfer":true,"upgrade":true,"setting":true,"nameModify":true,"guildWarBuff":true},
+{"position":8,"name":"Vice Guild Leader","leave":true,"dismiss":false,"approve":true,"appoint":true,"kick":true,"transfer":false,"upgrade":true,"setting":true,"nameModify":false,"guildWarBuff":true},
+{"position":3,"name":"Cadre","leave":true,"dismiss":false,"approve":true,"appoint":true,"kick":true,"transfer":false,"upgrade":false,"setting":false,"nameModify":false,"guildWarBuff":false},
+{"position":2,"name":"Elite","leave":true,"dismiss":false,"approve":false,"appoint":false,"kick":false,"transfer":false,"upgrade":false,"setting":false,"nameModify":false,"guildWarBuff":false},
+{"position":1,"name":"Member","leave":true,"dismiss":false,"approve":false,"appoint":false,"kick":false,"transfer":false,"upgrade":false,"setting":false,"nameModify":false,"guildWarBuff":false}
+]

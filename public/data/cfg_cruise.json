@@ -1,0 +1,17 @@
+[
+{"idx":1,"type":1,"items":[1001,1007,2112,2169,2170],"baseItemAmounts":[0,0,2,1,1],"levelItemAmounts":[50,1,0,0,0],"baseItemProbs":[1,1,0.3,0.6,0.05],"levelItemProbs":[0,0,0.001,0.0002,0.0002]},
+{"idx":2,"type":1,"items":[1001,1007,2112,2169,2170],"baseItemAmounts":[0,0,2,1,1],"levelItemAmounts":[50,1,0,0,0],"baseItemProbs":[1,1,0.3,0.6,0.05],"levelItemProbs":[0,0,0.001,0.0002,0.0002]},
+{"idx":3,"type":1,"items":[1001,1007,2112,2169,2170],"baseItemAmounts":[0,0,2,1,1],"levelItemAmounts":[50,1,0,0,0],"baseItemProbs":[1,1,0.3,0.6,0.1],"levelItemProbs":[0,0,0.001,0.0002,0.0002]},
+{"idx":4,"type":2,"items":[],"baseItemAmounts":[],"levelItemAmounts":[],"baseItemProbs":[],"levelItemProbs":[]},
+{"idx":5,"type":1,"items":[1001,1007,2112,2169,2170,2171],"baseItemAmounts":[0,0,2,1,1,1],"levelItemAmounts":[50,1,0,0,0,0],"baseItemProbs":[1,1,0.4,0.2,0.4,0.05],"levelItemProbs":[0,0,0.001,0.0002,0.0002,0.0002]},
+{"idx":6,"type":1,"items":[1001,1007,2112,2169,2170,2171],"baseItemAmounts":[0,0,2,1,1,1],"levelItemAmounts":[50,1,0,0,0,0],"baseItemProbs":[1,1,0.4,0.2,0.4,0.05],"levelItemProbs":[0,0,0.001,0.0002,0.0002,0.0002]},
+{"idx":7,"type":1,"items":[1001,1007,2112,2169,2170,2171],"baseItemAmounts":[0,0,2,1,1,1],"levelItemAmounts":[50,1,0,0,0,0],"baseItemProbs":[1,1,0.4,0.2,0.4,0.05],"levelItemProbs":[0,0,0.001,0.0002,0.0002,0.0002]},
+{"idx":8,"type":2,"items":[],"baseItemAmounts":[],"levelItemAmounts":[],"baseItemProbs":[],"levelItemProbs":[]},
+{"idx":9,"type":1,"items":[1001,1007,2112,2169,2170,2171],"baseItemAmounts":[0,0,3,1,1,1],"levelItemAmounts":[50,1,0,0,0,0],"baseItemProbs":[1,1,0.4,0.2,0.1,0.2],"levelItemProbs":[0,0,0.001,0.0002,0.0002,0.0002]},
+{"idx":10,"type":1,"items":[1001,1007,2112,2169,2170,2171],"baseItemAmounts":[0,0,3,1,1,1],"levelItemAmounts":[50,1,0,0,0,0],"baseItemProbs":[1,1,0.4,0.2,0.1,0.2],"levelItemProbs":[0,0,0.001,0.0002,0.0002,0.0002]},
+{"idx":11,"type":1,"items":[1001,1007,2112,2169,2170,2171],"baseItemAmounts":[0,0,3,1,1,1],"levelItemAmounts":[50,1,0,0,0,0],"baseItemProbs":[1,1,0.4,0.2,0.1,0.3],"levelItemProbs":[0,0,0.001,0.0002,0.0002,0.0002]},
+{"idx":12,"type":2,"items":[],"baseItemAmounts":[],"levelItemAmounts":[],"baseItemProbs":[],"levelItemProbs":[]},
+{"idx":13,"type":1,"items":[1001,1007,2112,2170,2171,2172],"baseItemAmounts":[0,0,4,1,1,1],"levelItemAmounts":[50,1,0,0,0,0],"baseItemProbs":[1,1,0.4,0.1,0.2,0.1],"levelItemProbs":[0,0,0.002,0.0003,0.0003,0.0003]},
+{"idx":14,"type":1,"items":[1001,1007,2112,2170,2171,2172],"baseItemAmounts":[0,0,4,1,1,1],"levelItemAmounts":[50,1,0,0,0,0],"baseItemProbs":[1,1,0.4,0.1,0.2,0.1],"levelItemProbs":[0,0,0.002,0.0003,0.0003,0.0003]},
+{"idx":15,"type":1,"items":[1001,1007,2112,2170,2171,2172],"baseItemAmounts":[0,0,4,1,1,1],"levelItemAmounts":[50,1,0,0,0,0],"baseItemProbs":[1,1,0.4,0.1,0.2,0.1],"levelItemProbs":[0,0,0.002,0.0003,0.0003,0.0003]}
+]

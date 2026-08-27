@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #060914; /* sao-darker */
+    background-image: 
+      linear-gradient(rgba(22, 34, 53, 0.2) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(22, 34, 53, 0.2) 1px, transparent 1px);
+    background-size: 32px 32px;
+    background-position: center;
+  }
+
+  /* Custom Neon Blue Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #060914;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #00f0ff;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #00ffff;
+  }
+}
+
+/* SAO Signature Hexagonal/Polygonal Clip Path Classes */
+.sao-clip-poly {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%);
+}
+
+.sao-clip-tab {
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+}
+
+.sao-clip-angle-l {
+  clip-path: polygon(15px 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.sao-clip-angle-r {
+  clip-path: polygon(0 0, calc(100% - 15px) 0, 100% 100%, 0 100%);
+}
+
+.sao-clip-card {
+  clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
+}
+
+/* Holographic Glitch lines background */
+.hologram-grid {
+  position: relative;
+}
+.hologram-grid::before {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0; left: 0; bottom: 0; right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 240, 255, 0.1) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.04), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.04));
+  z-index: 2;
+  background-size: 100% 4px, 6px 100%;
+  pointer-events: none;
+}
