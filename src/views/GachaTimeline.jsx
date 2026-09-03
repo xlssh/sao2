@@ -22,8 +22,12 @@ export default function GachaTimeline() {
   // Collapsible Drop Pool State
   const [showDropPool, setShowDropPool] = useState(false);
 
-  // Parse today's default date: Thursday, August 27, 2026
-  const today = useMemo(() => new Date('2026-08-27'), []);
+  // Live clock: banner statuses are always computed against the actual current date.
+  const today = useMemo(() => new Date(), []);
+  const todayLabel = useMemo(
+    () => today.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }),
+    [today]
+  );
 
   // Compute all calendar banners
   const banners = useMemo(() => {
@@ -237,7 +241,7 @@ export default function GachaTimeline() {
 
           <div className="bg-sao-orange/10 border border-sao-orange/40 px-4 py-2 rounded text-xs font-mono">
             <span className="text-slate-400 block text-[10px] uppercase">Simulation Date Clock</span>
-            <span className="font-bold text-sao-orange animate-pulse">August 27, 2026 (STABLE)</span>
+            <span className="font-bold text-sao-orange animate-pulse">{todayLabel} (LIVE)</span>
           </div>
         </div>
       </div>

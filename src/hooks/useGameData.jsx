@@ -9,10 +9,22 @@ function baseUrl() {
   return import.meta.env.BASE_URL || '/';
 }
 
-async function fetchJson(file) {
-  const res = await fetch(`${baseUrl()}data/${file}`);
+// Manifest is always revalidated (tiny file) so the app notices fresh deploys.
+// Data files are content-addressed via their manifest hash (?h=…), so even a
+// stale cached index.html / old bundle can never show stale JSON: a changed
+// file gets a new URL, an unchanged file keeps its cache-friendly URL.
+async function fetchJson(file, { hash, noStore } = {}) {
+  const url = `${baseUrl()}data/${file}${hash ? `?h=${hash}` : ''}`;
+  const res = await fetch(url, noStore ? { cache: 'no-store' } : undefined);
   if (!res.ok) throw new Error(`${file} (HTTP ${res.status})`);
   return res.json();
+}
+
+// CONFIG_FILES key (camelCase) -> manifest files key (snake_case stem of filename).
+export function manifestKeyFor(configKey) {
+  const file = CONFIG_FILES[configKey];
+  if (!file) return null;
+  return file.replace(/^cfg_/, '').replace(/\.json$/, '');
 }
 
 export function GameDataProvider({ children }) {
@@ -23,14 +35,18 @@ export function GameDataProvider({ children }) {
   const [manifest, setManifest] = useState(null);
   const [error, setError] = useState(null);
   const inFlight = useRef(new Map());
+  const manifestRef = useRef(null);
 
   // Preload manifest + core scope (heroes/items/skills for search & cross-links).
   useEffect(() => {
     let cancelled = false;
     (async () => {
       try {
-        const m = await fetchJson('manifest.json').catch(() => null);
-        if (!cancelled && m) setManifest(m);
+        const m = await fetchJson('manifest.json', { noStore: true }).catch(() => null);
+        if (!cancelled && m) {
+          manifestRef.current = m;
+          setManifest(m);
+        }
       } catch { /* manifest optional in dev */ }
       try {
         await ensureScope('core');
@@ -58,7 +74,9 @@ export function GameDataProvider({ children }) {
         const results = await Promise.allSettled(
           missing.map(async (key) => {
             setFileStatus((p) => ({ ...p, [key]: 'loading' }));
-            const json = await fetchJson(CONFIG_FILES[key]);
+            const stem = manifestKeyFor(key);
+            const hash = stem ? manifestRef.current?.files?.[stem]?.hash : null;
+            const json = await fetchJson(CONFIG_FILES[key], { hash });
             setData((prev) => ({ ...prev, [key]: json }));
             setFileStatus((p) => ({ ...p, [key]: 'success' }));
             return key;

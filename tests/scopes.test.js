@@ -10,6 +10,16 @@ describe('dataScopes', () => {
     }
   });
 
+  it('every registry key derives to its manifest stem (cache-busting contract)', () => {
+    const manifest = JSON.parse(fs.readFileSync(new URL('../public/data/manifest.json', import.meta.url)));
+    const missing = [];
+    for (const [key, file] of Object.entries(CONFIG_FILES)) {
+      const stem = file.replace(/^cfg_/, '').replace(/\.json$/, '');
+      if (!manifest.files?.[stem]) missing.push(`${key} -> ${stem}`);
+    }
+    assert.deepEqual(missing, [], `registry keys missing from manifest: ${missing.join(', ')}`);
+  });
+
   it('every shipped cfg file is reachable from at least one scope', () => {
     const referencedFiles = new Set(Object.values(CONFIG_FILES));
     const rootFiles = fs.readdirSync(new URL('../', import.meta.url)).filter((f) => f.startsWith('cfg_') && f.endsWith('.json'));
