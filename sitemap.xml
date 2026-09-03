@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://anomalyco.github.io/sao2/#/events</loc><changefreq>daily</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/heroes</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/progression</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/skills</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/items</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/smithy</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/shops</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/market</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/gacha</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/bosses</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/chapters</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/arena</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/quests</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/guild</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/codex</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/bestiary</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/story</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/maxout</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/cp-lab</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/casino</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/shop-value</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://anomalyco.github.io/sao2/#/welfare</loc><changefreq>weekly</changefreq></url>
+</urlset>

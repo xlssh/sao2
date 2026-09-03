@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /sao2/
+Sitemap: https://anomalyco.github.io/sao2/sitemap.xml
