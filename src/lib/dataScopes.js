@@ -103,6 +103,9 @@ export const CONFIG_FILES = {
   cruiseBuffs: 'cfg_cruise_buff.json',
   enemies: 'cfg_enemy.json',
   armies: 'cfg_army.json',
+  armyFormations: 'cfg_army_formation.json',
+  enemyTemplates: 'cfg_enemy_template.json',
+  raidArmies: 'cfg_raid_army.json',
   npcs: 'cfg_npc.json',
   scenes: 'cfg_scene.json',
   dramas: 'cfg_drama.json',
@@ -156,7 +159,7 @@ export const SCOPES = {
   bosses: ['bosses', 'worldBossRanks', 'items'],
   chapters: ['chapters', 'chapterRewards', 'raids', 'challenges', 'conquests', 'cruises', 'cruiseBuffs', 'armies', 'enemies', 'items'],
   // Lazy heavy scopes: fetched only when their route mounts.
-  bestiary: ['armies', 'enemies', 'npcs', 'heroes', 'items', 'raids', 'chapters', 'bosses', 'questWanted', 'questWantedArmy'],
+  bestiary: ['armies', 'armyFormations', 'enemyTemplates', 'raidArmies', 'enemies', 'npcs', 'heroes', 'items', 'raids', 'chapters', 'bosses', 'questWanted', 'questWantedArmy'],
   story: ['dramas', 'dramaWords'],
   arena: ['arenaRewards', 'arenaRobots', 'coliseums', 'coliseumRanks', 'coliseumGuilds', 'coliseumGuildRanks', 'fairPvpHeroes', 'guildWarBuffs', 'guildWarRanks', 'worldBossRanks', 'heroes', 'items'],
   quests: ['quests', 'questVitality', 'questBounty', 'questLoop', 'questWanted', 'questWantedArmy', 'questWantedArmyEnhance', 'questWantedReward', 'checkIns', 'welfares', 'sevenDays', 'chests', 'itemProvs', 'items'],

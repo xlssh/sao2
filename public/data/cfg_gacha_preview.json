@@ -237,5 +237,7 @@
 {"cfgGachaId":1001,"cfgHeroId":1202,"displayRate":"0.06%","isUp":false},
 {"cfgGachaId":1001,"cfgHeroId":1203,"displayRate":"0.06%","isUp":false},
 {"cfgGachaId":1001,"cfgHeroId":1204,"displayRate":"0.06%","isUp":false},
-{"cfgGachaId":1001,"cfgHeroId":1205,"displayRate":"0.02%","isUp":false}
+{"cfgGachaId":1001,"cfgHeroId":1205,"displayRate":"0.02%","isUp":false},
+{"cfgGachaId":1001,"cfgHeroId":1206,"displayRate":"0.06%","isUp":false},
+{"cfgGachaId":1001,"cfgHeroId":1207,"displayRate":"0.02%","isUp":false}
 ]
