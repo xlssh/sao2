@@ -1,0 +1,13 @@
+[
+{"idx":1,"question":"How did you hear about our game?","options":["FaceBook","Instagram","Messenger","Google","Toutube","Others"]},
+{"idx":2,"question":"Where do you usually get your information from?","options":["Social Networking Websites","Video Websites","Live Streaming Platform","Game Website/Forum","Newspaper/Magazine","Others"]},
+{"idx":3,"question":"Did you ever read the Sword Art Online novels or watched the TV Series?","options":["Yes","No"]},
+{"idx":4,"question":"Do you like the game’s current art style?","options":["Yes","No"]},
+{"idx":5,"question":"After completing the novice guide, do you understand how the heroes cast skills?","options":["Yes","No"]},
+{"idx":6,"question":"Are you satisfied with the novice guide’s overall design?","options":["Yes","No"]},
+{"idx":7,"question":"Are you satisfied with the current battle process?","options":["Yes","No"]},
+{"idx":8,"question":"Do you think the game’s current storyline content is attractive to you?","options":["Yes","No"]},
+{"idx":9,"question":"Which system in the game most needs to be improved?","options":["Relic System","Skill System","Gear System","Training System","Guild System","Talent System"]},
+{"idx":10,"question":"Which online chat program do you use the most often?","options":["FB","Discord","Skype","Whatsapp/Linkin"]},
+{"idx":11,"question":"Which social networking app do you use the most?","options":["FB","Instagram","Twitter","Tiktok","Others"]}
+]

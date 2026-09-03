@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { useGameData } from '../hooks/useGameData';
 import { Shield, Swords, Package, Hammer, Compass, Users, CheckSquare, Gift, Layers, Search, Copy, Check, Info, Sparkles, Heart, Activity, Star, Mail, Trophy, Award } from 'lucide-react';
 
@@ -20,11 +21,12 @@ const PET_QUALITY_STYLES = {
   5: { name: 'Legendary', text: 'text-sao-orange', border: 'border-sao-orange/30', bg: 'bg-sao-orange/5' }
 };
 
-// 1. TEAM SYNERGY PLANNER
+// 1. TEAM SYNERGY PLANNER (+ support ratios + draft buff shop)
 export function SynergyPlanner() {
-  const { heroes, strategyHeroes, strategyFlags, loading, error } = useGameData();
+  const { heroes, strategyHeroes, strategyFlags, strategyRatios, strategyBuffs, loading, error } = useGameData();
   const [selectedTeam, setSelectedTeam] = useState([]);
   const [heroSearch, setHeroSearch] = useState('');
+  const [showShop, setShowShop] = useState(false);
 
   const heroFlagsMap = useMemo(() => {
     if (!strategyHeroes) return {};
@@ -174,6 +176,30 @@ export function SynergyPlanner() {
             ⚡ ACTIVE SYNERGIES ({activeSynergies.length})
           </span>
 
+          {(strategyRatios?.length > 0) && (
+            <div className="mt-3 pt-3 border-t border-[#1f2e46]/50 text-[10px] font-mono text-slate-500">
+              <span className="uppercase font-bold text-slate-400">Support conversion</span>
+              <div className="mt-1 space-y-0.5 max-h-24 overflow-y-auto">
+                {(strategyRatios || []).slice(0, 20).map((r) => (
+                  <div key={r.cfgId} className="flex justify-between"><span>R{r.roundStage} · rank {r.rank}</span><span className="text-sao-green">×{r.ratio}</span></div>
+                ))}
+              </div>
+            </div>
+          )}
+          <button onClick={() => setShowShop((s) => !s)} className="mt-3 w-full px-3 py-1.5 border border-[#1f2e46] rounded text-[10px] font-mono font-bold text-sao-orange hover:border-sao-orange/50">
+            {showShop ? 'HIDE DRAFT BUFF SHOP' : `DRAFT BUFF SHOP (${strategyBuffs?.length || 0})`}
+          </button>
+          {showShop && (
+            <div className="mt-2 space-y-1.5 max-h-56 overflow-y-auto">
+              {(strategyBuffs || []).map((b) => (
+                <div key={b.cfgId} className="p-2 bg-[#060914] border border-[#1f2e46] rounded text-[10px] font-mono">
+                  <div className="flex justify-between"><span className="font-bold text-slate-200">{b.name}</span><span className="text-sao-orange">◈{b.price}</span></div>
+                  <p className="text-slate-500 mt-0.5">{b.desc}</p>
+                </div>
+              ))}
+            </div>
+          )}
+
           {activeSynergies.length === 0 ? (
             <div className="flex-grow flex flex-col items-center justify-center text-center p-8 text-slate-500 font-mono text-xs">
               <Layers className="h-10 w-10 text-slate-600 mb-3" />
@@ -208,7 +234,8 @@ export function SynergyPlanner() {
 // 2. FLOOR BOSSES DIRECTORY
 export function FloorBosses() {
   const { bosses } = useGameData();
-  const [bossSearch, setBossSearch] = useState('');
+  const [params] = useSearchParams();
+  const [bossSearch, setBossSearch] = useState(params.get('floor') || '');
   const [bossTypeFilter, setBossTypeFilter] = useState('all');
 
   const filteredBosses = useMemo(() => {
@@ -401,9 +428,11 @@ export function VitalityTracker() {
 
 // 4. COMPANION PETS DIRECTORY
 export function CompanionPets() {
-  const { pets } = useGameData();
-  const [petSearch, setPetSearch] = useState('');
+  const { pets, petSteps } = useGameData();
+  const [routeParams] = useSearchParams();
+  const [petSearch, setPetSearch] = useState(routeParams.get('q') || '');
   const [petQualityFilter, setPetQualityFilter] = useState('all');
+  const [evoPetId, setEvoPetId] = useState(null);
 
   const filteredPets = useMemo(() => {
     if (!pets) return [];
@@ -413,6 +442,12 @@ export function CompanionPets() {
       return matchesSearch && matchesQuality;
     }).sort((a, b) => b.quality - a.quality);
   }, [pets, petSearch, petQualityFilter]);
+
+  const evoSteps = useMemo(() => {
+    if (evoPetId == null || !petSteps) return [];
+    return petSteps.filter((s) => s.cfgPetId === evoPetId).sort((a, b) => a.step - b.step);
+  }, [evoPetId, petSteps]);
+  const evoPet = useMemo(() => (pets || []).find((p) => p.cfgPetId === evoPetId), [pets, evoPetId]);
 
   return (
     <div className="space-y-4">
@@ -441,13 +476,33 @@ export function CompanionPets() {
         </select>
       </div>
 
+      {evoPetId != null && (
+        <div className="p-4 bg-[#0c1322] border border-sao-blue/30 rounded">
+          <div className="flex items-center justify-between mb-2">
+            <span className="text-xs font-bold text-slate-200 uppercase">Evolution path — {evoPet?.name || `#${evoPetId}`} ({evoSteps.length} stages)</span>
+            <button onClick={() => setEvoPetId(null)} className="text-[10px] font-mono text-slate-400 hover:text-slate-200 border border-[#1f2e46] px-2 py-0.5 rounded">Close</button>
+          </div>
+          <div className="space-y-1.5 max-h-[240px] overflow-y-auto pr-1">
+            {evoSteps.map((s) => (
+              <div key={s.recordId} className="flex justify-between gap-2 p-2 bg-[#060914] border border-[#1f2e46]/60 rounded font-mono text-[11px]">
+                <span className="text-slate-300">Stage {s.step} · army #{s.cfgArmyId} · growth {s.minGrowth}-{s.maxGrowth}</span>
+                <span className="text-slate-500 text-right">{(s.items || []).map((id, i) => `#${id}×${(s.itemAmounts || [])[i]}`).join(' · ')}</span>
+              </div>
+            ))}
+            {evoSteps.length === 0 && <p className="text-[11px] font-mono text-slate-500">No evolution stages datamined for this pet.</p>}
+          </div>
+        </div>
+      )}
+
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 max-h-[500px] overflow-y-auto pr-1">
         {filteredPets.map(pet => {
           const qStyle = PET_QUALITY_STYLES[pet.quality] || { name: 'Common', text: 'text-slate-400', border: 'border-slate-800', bg: 'bg-slate-900/10' };
+          const stageCount = (petSteps || []).filter((s) => s.cfgPetId === pet.cfgPetId).length;
           return (
-            <div 
+            <div
               key={pet.cfgPetId}
-              className={`p-4 border rounded ${qStyle.bg} ${qStyle.border} flex flex-col justify-between h-[130px]`}
+              onClick={() => setEvoPetId(pet.cfgPetId)}
+              className={`p-4 border rounded ${qStyle.bg} ${qStyle.border} flex flex-col justify-between h-[150px] cursor-pointer hover:border-sao-blue/50`}
             >
               <div>
                 <div className="flex justify-between items-start">
@@ -463,6 +518,7 @@ export function CompanionPets() {
                 <div>Level Cap: <span className="text-slate-200 font-bold">{pet.maxLevel}</span></div>
                 <div>Max Growth: <span className="text-sao-blue font-bold">{pet.maxGrowth} pts</span></div>
               </div>
+              <div className="text-[9px] font-mono text-sao-blue mt-1">{stageCount} evo stages — click for path →</div>
             </div>
           );
         })}
@@ -528,7 +584,8 @@ export function ChallengeTrials() {
 // 6. COMBAT EXAMS DIRECTORY
 export function CombatExams() {
   const { exams } = useGameData();
-  const [examSearch, setExamSearch] = useState('');
+  const [routeParams] = useSearchParams();
+  const [examSearch, setExamSearch] = useState(routeParams.get('q') || '');
 
   const filteredExams = useMemo(() => {
     if (!exams) return [];
@@ -578,7 +635,8 @@ export function CombatExams() {
 // 7. SYSTEM MAILROOM ARCHIVE
 export function SystemMailroom() {
   const { mails } = useGameData();
-  const [mailSearch, setMailSearch] = useState('');
+  const [routeParams] = useSearchParams();
+  const [mailSearch, setMailSearch] = useState(routeParams.get('q') || '');
 
   const filteredMails = useMemo(() => {
     if (!mails) return [];
@@ -628,9 +686,9 @@ export function SystemMailroom() {
   );
 }
 
-// 8. VIP PRIVILEGES SELECTOR
+// 8. VIP PRIVILEGES SELECTOR (+ full unlock matrix from cfg_vip_privilege)
 export function VipPrivileges() {
-  const { vips } = useGameData();
+  const { vips, vipPrivileges } = useGameData();
   const [selectedVipLevel, setSelectedVipLevel] = useState(0);
 
   const vipDetails = useMemo(() => {
@@ -638,7 +696,19 @@ export function VipPrivileges() {
     return vips.find(v => v.vipLevel === selectedVipLevel) || vips[0];
   }, [vips, selectedVipLevel]);
 
+  const privilegeRows = useMemo(() => {
+    if (!vipPrivileges || !vipDetails) return [];
+    return vipPrivileges.map((p) => {
+      const raw = vipDetails[p.keyName];
+      const display = typeof raw === 'boolean' ? (raw ? 'YES' : '—') : (raw ?? '—');
+      let desc = p.desc || p.keyName;
+      try { desc = desc.replace('{0}', display); } catch { /* keep template */ }
+      return { ...p, display, desc };
+    });
+  }, [vipPrivileges, vipDetails]);
+
   return (
+    <div className="space-y-6">
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
       <div className="lg:col-span-6 space-y-6 bg-[#0c1322] border border-[#1f2e46] p-5 rounded-lg">
         <div className="flex items-center justify-between">
@@ -725,13 +795,31 @@ export function VipPrivileges() {
         )}
       </div>
     </div>
+    {privilegeRows.length > 0 && (
+      <div className="bg-[#0c1322] border border-[#1f2e46] p-5 rounded-lg">
+        <span className="text-[10px] font-bold tracking-widest text-slate-400 uppercase block pb-3 border-b border-[#1f2e46]/50">
+          📜 FULL UNLOCK MATRIX — VIP {selectedVipLevel} ({privilegeRows.length} privileges)
+        </span>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-1.5 mt-3 max-h-[320px] overflow-y-auto pr-1">
+          {privilegeRows.map((p) => (
+            <div key={p.id} className="flex justify-between gap-2 p-2 bg-[#060914] border border-[#1f2e46]/60 rounded font-mono text-[11px]">
+              <span className="text-slate-400">{p.desc}</span>
+              <span className={`shrink-0 font-bold ${p.display === '—' ? 'text-slate-600' : 'text-sao-blue'}`}>{p.display}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+    </div>
   );
 }
 
-// 9. CORE RELICS INDEX
+// 9. CORE RELICS INDEX (+ dig odds from cfg_shrine_dig)
 export function CoreRelics() {
-  const { shrines, shrineRelics } = useGameData();
+  const { shrines, shrineRelics, shrineDigs, items } = useGameData();
   const [selectedCoreId, setSelectedCoreId] = useState(1);
+  const [showDig, setShowDig] = useState(false);
+  const [digQuality, setDigQuality] = useState('all');
 
   const currentCoreRelics = useMemo(() => {
     if (!shrineRelics) return [];
@@ -743,7 +831,20 @@ export function CoreRelics() {
     return shrines.find(s => s.cfgShrineId === selectedCoreId) || shrines[0];
   }, [shrines, selectedCoreId]);
 
+  const itemName = useMemo(() => {
+    const m = {};
+    (items || []).forEach((i) => { m[i.cfgItemId] = i.name; });
+    return (id) => m[id] || `#${id}`;
+  }, [items]);
+
+  const digRows = useMemo(() => {
+    const rows = (shrineDigs || []).filter((d) => digQuality === 'all' || String(d.quality) === digQuality);
+    const total = rows.reduce((a, r) => a + (r.weight || 0), 0) || 1;
+    return { rows: rows.slice(0, 120), total };
+  }, [shrineDigs, digQuality]);
+
   return (
+    <div className="space-y-6">
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
       <div className="lg:col-span-4 space-y-2">
         <span className="text-[10px] font-bold tracking-widest text-slate-400 uppercase block pl-2">RELIC CORE MODULES</span>
@@ -789,6 +890,30 @@ export function CoreRelics() {
         </div>
       </div>
     </div>
+    <div className="bg-[#0c1322] border border-[#1f2e46] p-4 rounded-lg">
+      <button onClick={() => setShowDig((s) => !s)} className="w-full flex items-center justify-between text-xs font-bold text-slate-200 uppercase">
+        <span>⛏ Relic dig odds ({shrineDigs?.length || 0} outcomes)</span>
+        <span className="text-sao-blue font-mono text-[10px]">{showDig ? 'COLLAPSE' : 'EXPAND'}</span>
+      </button>
+      {showDig && (
+        <div className="mt-3 space-y-2">
+          <select value={digQuality} onChange={(e) => setDigQuality(e.target.value)} className="bg-[#060914] border border-[#1f2e46] text-slate-300 text-xs rounded px-2 py-1" aria-label="Dig quality filter">
+            <option value="all">All qualities</option>
+            <option value="1">Q1</option><option value="2">Q2</option><option value="3">Q3</option><option value="4">Q4</option><option value="5">Q5</option>
+          </select>
+          <div className="space-y-1 max-h-[260px] overflow-y-auto pr-1 font-mono text-[11px]">
+            {digRows.rows.map((d) => (
+              <div key={d.cfgShrineDigId} className="flex justify-between border-b border-[#1f2e46]/30 py-0.5">
+                <span className="text-slate-400">Q{d.quality} · {itemName((d.items || [])[0])}×{(d.itemAmounts || [])[0]} · hall Lv {d.minBuildLevel}-{d.maxBuildLevel}</span>
+                <span className="text-sao-blue">{(((d.weight || 0) / digRows.total) * 100).toFixed(2)}%</span>
+              </div>
+            ))}
+          </div>
+          <p className="text-[10px] font-mono text-slate-600">Relic upgrade cost rule: (level−1)×2 attempts + (quality+2)×(level−1) materials per client formula.</p>
+        </div>
+      )}
+    </div>
+    </div>
   );
 }
 
@@ -797,8 +922,21 @@ export function GiftVault() {
   const { welfareCodes } = useGameData();
   const [copiedCode, setCopiedCode] = useState('');
 
-  const handleCopyCode = (code) => {
-    navigator.clipboard.writeText(code);
+  const handleCopyCode = async (code) => {
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(code);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = code;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+    } catch {
+      // Clipboard unavailable (permissions / insecure context) — code stays selectable.
+    }
     setCopiedCode(code);
     setTimeout(() => setCopiedCode(''), 2000);
   };

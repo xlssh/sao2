@@ -25,7 +25,7 @@ const SUCCESS_RATES = {
 };
 
 export default function GearRefinement() {
-  const { gearStars, loading, error } = useGameData();
+  const { gearStars, gearLevels, gearMasters, items, loading, error } = useGameData();
 
   const [selectedPart, setSelectedPart] = useState(1); // 1 = Weapon
   const [currentStar, setCurrentStar] = useState(0); // 0 to 9
@@ -43,6 +43,27 @@ export default function GearRefinement() {
     // Find matching part and target star in cfg_gear_star
     return gearStars.find(gs => gs.part === selectedPart && gs.star === targetStar);
   }, [gearStars, selectedPart, currentStar]);
+
+  const itemName = useMemo(() => {
+    const m = {};
+    (items || []).forEach((i) => { m[i.cfgItemId] = i.name; });
+    return (id) => m[id] || `#${id}`;
+  }, [items]);
+
+  // Expected-cost plan: geometric expectation 1/p per star + level curve totals.
+  const evPlan = useMemo(() => {
+    if (!gearStars) return [];
+    return Array.from({ length: 10 }, (_, i) => i + 1).map((star) => {
+      const row = gearStars.find((gs) => gs.part === selectedPart && gs.star === star);
+      const p = SUCCESS_RATES[star] || 0.5;
+      const cost = row?.itemAmounts?.[0] || 0;
+      return { star, p, cost, expected: cost / p, item: row?.items?.[0] };
+    });
+  }, [gearStars, selectedPart]);
+
+  const levelCurve = useMemo(() => (gearLevels || [])
+    .filter((g) => g.part === selectedPart)
+    .sort((a, b) => a.level - b.level), [gearLevels, selectedPart]);
 
   const handleRefine = () => {
     if (!nextStarDetails || currentStar >= 10) return;
@@ -228,6 +249,31 @@ export default function GearRefinement() {
             <div className="flex justify-between items-center bg-[#060914] p-3 rounded border border-[#1f2e46] text-xs font-mono">
               <span className="text-slate-500 uppercase text-[9px]">Refinement Crystals Expended</span>
               <span className="text-sao-blue font-black text-sm">{cumulativeCrystals} crystals</span>
+            </div>
+
+            {/* Expected-cost plan (geometric expectation, community rates) */}
+            <div className="bg-[#060914] p-3 rounded border border-[#1f2e46] text-xs font-mono">
+              <span className="text-slate-500 uppercase text-[9px] block mb-1">Expected cost to next stars* ({PART_NAMES[selectedPart]})</span>
+              {evPlan.filter((r) => r.star > currentStar).slice(0, 4).map((r) => (
+                <div key={r.star} className="flex justify-between py-0.5 border-b border-[#1f2e46]/30">
+                  <span className="text-slate-400">★{r.star} @ {Math.round(r.p * 100)}%</span>
+                  <span className="text-sao-green">≈{Math.ceil(r.expected)} {itemName(r.item)}</span>
+                </div>
+              ))}
+              <p className="text-slate-600 text-[9px] mt-1">*Rates are community estimates, not datamined. E[cost] = cost ÷ p.</p>
+            </div>
+
+            {/* Level curve + mastery */}
+            <div className="bg-[#060914] p-3 rounded border border-[#1f2e46] text-xs font-mono max-h-40 overflow-y-auto">
+              <span className="text-slate-500 uppercase text-[9px] block mb-1">Level curve ({levelCurve.length} rows)</span>
+              {levelCurve.slice(0, 12).map((g) => (
+                <div key={g.recordId} className="flex justify-between py-0.5 border-b border-[#1f2e46]/30 text-slate-400">
+                  <span>Lv {g.level}</span><span>{g.itemAmount} crystal</span>
+                </div>
+              ))}
+              {(gearMasters || []).length > 0 && (
+                <div className="mt-2 text-slate-500">Mastery: {(gearMasters || []).slice(0, 4).map((m) => `T${m.type} Lv${m.level}`).join(' · ')}</div>
+              )}
             </div>
 
             {/* Refinement History Log */}

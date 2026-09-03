@@ -23,41 +23,16 @@ yarn-error.log*
 # ----------------------------------------------------
 # JSON DATAMINING ASSETS CONFIGURATION
 # ----------------------------------------------------
-# Ignore all raw JSON files ONLY in the project root
+# Production tracks ALL player-useful cfg_*.json (lazy-loaded per route,
+# so bundle stays lean). Only truly internal files stay ignored below.
+# Ignore all raw JSON files ONLY in the project root, then unignore all
+# player-useful ones (re-ignore internal-only assets below):
 /cfg_*.json
+!/cfg_*.json
 
-# Explicitly unignore ONLY the 27 JSON configs that our React app consumes:
-!cfg_hero.json
-!cfg_item.json
-!cfg_skill_active.json
-!cfg_skill_passive.json
-!cfg_activity.json
-!cfg_activity_template.json
-!cfg_equipment.json
-!cfg_equipment_suit.json
-!cfg_smithy_forge.json
-!cfg_gacha.json
-!cfg_strategy_hero.json
-!cfg_strategy_flag.json
-!cfg_strategy_ratio.json
-!cfg_boss.json
-!cfg_quest.json
-!cfg_quest_vitality.json
-!cfg_homeland_building.json
-!cfg_homeland_building_level.json
-!cfg_welfare_code.json
-!cfg_pet.json
-!cfg_pet_step.json
-!cfg_vip.json
-!cfg_shrine.json
-!cfg_shrine_relic.json
-!cfg_trial.json
-!cfg_exam.json
-!cfg_mail.json
-!cfg_guild_tech.json
-!cfg_activity_monopoly.json
-!cfg_gear_star.json
-!cfg_gear_level.json
-!cfg_shop.json
-!cfg_gacha_store.json
-!cfg_guild_donate.json
+# Internal-only: battle engine internals, profanity filter, sys flags
+/cfg_battle_setting.json
+/cfg_battle_shade.json
+/cfg_filter.json
+/cfg_system.json
+/cfg_figure.json

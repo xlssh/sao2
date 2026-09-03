@@ -1,0 +1,12 @@
+[
+{"recordId":1,"type":2,"rank":1,"items":[1006,2001,1004,20046],"itemAmounts":[3000,10,300,3]},
+{"recordId":2,"type":2,"rank":2,"items":[1006,2001,1004,20046],"itemAmounts":[2500,8,300,2]},
+{"recordId":3,"type":2,"rank":3,"items":[1006,2001,1004,20046],"itemAmounts":[2000,6,250,1]},
+{"recordId":4,"type":2,"rank":4,"items":[1006,2001,1004,20046],"itemAmounts":[1500,5,250,1]},
+{"recordId":5,"type":2,"rank":5,"items":[1006,2001,1004],"itemAmounts":[1000,4,200]},
+{"recordId":6,"type":2,"rank":6,"items":[1006,2001,1004],"itemAmounts":[800,3,200]},
+{"recordId":7,"type":2,"rank":7,"items":[1006,2001,1004],"itemAmounts":[700,3,200]},
+{"recordId":8,"type":2,"rank":8,"items":[1006,2001,1004],"itemAmounts":[600,2,100]},
+{"recordId":9,"type":2,"rank":9,"items":[1006,2001,1004],"itemAmounts":[500,2,100]},
+{"recordId":10,"type":2,"rank":10,"items":[1006,2001,1004],"itemAmounts":[400,2,100]}
+]

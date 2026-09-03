@@ -1,0 +1,15 @@
+[
+{"type":3,"refreshItemId":1002,"refreshItemAmount":20,"refreshItemAmountAdd":10,"randoms":[1,2,4,1],"dailyMaxCount":9999},
+{"type":4,"refreshItemId":1002,"refreshItemAmount":20,"refreshItemAmountAdd":10,"randoms":[1,2,5],"dailyMaxCount":9999},
+{"type":1,"refreshItemId":1006,"refreshItemAmount":100,"refreshItemAmountAdd":50,"randoms":[1,2,5],"dailyMaxCount":9999},
+{"type":2,"refreshItemId":1002,"refreshItemAmount":20,"refreshItemAmountAdd":10,"randoms":[4,3,1],"dailyMaxCount":9999},
+{"type":5,"refreshItemId":1002,"refreshItemAmount":100,"refreshItemAmountAdd":50,"randoms":[1,2,2,3],"dailyMaxCount":9999},
+{"type":6,"refreshItemId":1002,"refreshItemAmount":20,"refreshItemAmountAdd":10,"randoms":[3,2,2,1],"dailyMaxCount":9999},
+{"type":7,"refreshItemId":2409,"refreshItemAmount":1,"refreshItemAmountAdd":0,"randoms":[2,3,1,1,1],"dailyMaxCount":50},
+{"type":8,"refreshItemId":1002,"refreshItemAmount":20,"refreshItemAmountAdd":10,"randoms":[1,1,4,2],"dailyMaxCount":9999},
+{"type":9,"refreshItemId":1001,"refreshItemAmount":10000,"refreshItemAmountAdd":0,"randoms":[8],"dailyMaxCount":9999},
+{"type":10,"refreshItemId":1002,"refreshItemAmount":20,"refreshItemAmountAdd":10,"randoms":[8],"dailyMaxCount":9999},
+{"type":11,"refreshItemId":1002,"refreshItemAmount":20,"refreshItemAmountAdd":10,"randoms":[8],"dailyMaxCount":9999},
+{"type":12,"refreshItemId":1002,"refreshItemAmount":20,"refreshItemAmountAdd":10,"randoms":[8],"dailyMaxCount":9999},
+{"type":13,"refreshItemId":1002,"refreshItemAmount":20,"refreshItemAmountAdd":10,"randoms":[4,2,2],"dailyMaxCount":9999}
+]

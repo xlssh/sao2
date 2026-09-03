@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { useGameData } from '../hooks/useGameData';
 import { Shield, Zap, Search, Eye, Filter, HelpCircle, Star, Heart } from 'lucide-react';
 
@@ -16,10 +17,13 @@ const JOBS = {
   4: 'Cleric (Healer)'
 };
 
-export default function HeroEncyclopedia() {
+import { renderSkillDesc } from '../lib/calc';
+
+export default function HeroEncyclopedia({ deepLinkHeroId }) {
   const { heroes, skillsActive, skillsPassive, loading, error } = useGameData();
 
-  const [search, setSearch] = useState('');
+  const [urlParams] = useSearchParams();
+  const [search, setSearch] = useState(urlParams.get('q') || '');
   const [selectedElement, setSelectedElement] = useState('all');
   const [selectedJob, setSelectedJob] = useState('all');
   const [selectedRank, setSelectedRank] = useState('all');
@@ -44,12 +48,15 @@ export default function HeroEncyclopedia() {
     });
   }, [heroes, search, selectedElement, selectedJob, selectedRank]);
 
-  // Set the first hero as selected if none is selected
+  // Set the first hero as selected if none is selected (honor deep link ?/heroes/:id)
   React.useEffect(() => {
     if (filteredHeroes.length > 0 && !selectedHero) {
-      setSelectedHero(filteredHeroes[0]);
+      const target = deepLinkHeroId
+        ? filteredHeroes.find((h) => String(h.cfgHeroId) === String(deepLinkHeroId)) || heroes.find((h) => String(h.cfgHeroId) === String(deepLinkHeroId))
+        : null;
+      setSelectedHero(target || filteredHeroes[0]);
     }
-  }, [filteredHeroes, selectedHero]);
+  }, [filteredHeroes, selectedHero, deepLinkHeroId, heroes]);
 
   // Look up current skills for selected hero
   const heroSkills = useMemo(() => {
@@ -66,25 +73,9 @@ export default function HeroEncyclopedia() {
     return { active, passives };
   }, [selectedHero, skillsActive, skillsPassive]);
 
-  // Skill description formula parsing
-  const parseDescription = (desc, params, levelParams, level) => {
-    if (!desc) return 'No specification code registered.';
-    let result = desc;
-    
-    const paramsList = params || [];
-    const levelParamsList = levelParams || [];
-
-    for (let i = 0; i < paramsList.length; i++) {
-      const base = paramsList[i] || 0;
-      const scale = levelParamsList[i] || 0;
-      // Formula: base + (level - 1) * scale
-      const val = base + (level - 1) * scale;
-      // Precision format
-      const formattedVal = Number(val.toFixed(2)).toString();
-      result = result.replace(`{${i}}`, `<span class="text-sao-blue font-black underline decoration-dashed">${formattedVal}</span>`);
-    }
-    return result;
-  };
+  // Skill description formula parsing (sanitized + shared with calc lib)
+  const parseDescription = (desc, params, levelParams, level) =>
+    renderSkillDesc(desc, params, levelParams, level);
 
   if (loading) {
     return (

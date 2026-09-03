@@ -11,10 +11,13 @@ const QUALITY_STYLES = {
   6: { name: 'Mythic', border: 'border-sao-red/50', text: 'text-sao-red', glow: 'shadow-[0_0_12px_rgba(255,42,42,0.5)]', bg: 'bg-sao-red/10' }
 };
 
-export default function ItemIndex() {
-  const { items, loading, error } = useGameData();
+import { useSearchParams } from 'react-router-dom';
 
-  const [search, setSearch] = useState('');
+export default function ItemIndex() {
+  const { items, chests, itemProvs, loading, error } = useGameData();
+  const [params] = useSearchParams();
+
+  const [search, setSearch] = useState(params.get('q') || '');
   const [selectedQuality, setSelectedQuality] = useState('all');
   const [selectedItem, setSelectedItem] = useState(null);
   const [currentPage, setCurrentPage] = useState(1);
@@ -171,6 +174,10 @@ export default function ItemIndex() {
           {selectedItem ? (
             (() => {
               const style = QUALITY_STYLES[selectedItem.quality] || QUALITY_STYLES[1];
+              const id = selectedItem.cfgItemId;
+              const inChests = (chests || []).filter((c) => (c.items || []).includes(id)).slice(0, 12);
+              const provs = (itemProvs || []).filter((p) =>
+                String(p.provValue).includes(String(id)) || (p.name || '').toLowerCase().includes((selectedItem.name || '').toLowerCase())).slice(0, 12);
               return (
                 <div className={`bg-sao-slate/80 border p-6 rounded-lg space-y-6 relative hologram-grid transition-all duration-300 ${style.border} ${style.glow}`}>
                   
@@ -225,6 +232,19 @@ export default function ItemIndex() {
                         </div>
                       </div>
                     )}
+
+                    <div className="space-y-1">
+                      <span className="text-sao-blue font-bold text-[10px] uppercase block">Where to farm ({inChests.length + provs.length})</span>
+                      {(inChests.length === 0 && provs.length === 0) && (
+                        <p className="text-[10px] text-slate-500">No chest or drop-source rows reference this item.</p>
+                      )}
+                      {inChests.map((c) => (
+                        <div key={c.cfgChestId} className="text-[10px] text-slate-400">📦 Chest #{c.cfgChestId} (type {c.type})</div>
+                      ))}
+                      {provs.map((p) => (
+                        <div key={p.provId} className="text-[10px] text-slate-400">🌍 {p.name} <span className="text-slate-600">{p.provType}:{String(p.provValue).slice(0, 32)}</span></div>
+                      ))}
+                    </div>
 
                     <div className="border-t border-sao-border/50 pt-4 text-[9px] text-slate-500 space-y-1">
                       <div>Raw Icon Asset: <span className="text-slate-400">icon_{selectedItem.icon}.png</span></div>

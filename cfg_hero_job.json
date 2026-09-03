@@ -1,0 +1,6 @@
+[
+{"job":1,"initEnergy":0,"roundEnergy":0,"actionEnergy":20,"onHitEnergy":0,"onKillEnergy":40,"icon":1,"desc":"Damage Dealer: This class has powerful attacks. For this class, each time using Basic / Skill attack, restore 20 Lethal Pts; when killing the enemy, bonus obtain 40 Lethal Pts."},
+{"job":2,"initEnergy":0,"roundEnergy":0,"actionEnergy":10,"onHitEnergy":20,"onKillEnergy":0,"icon":2,"desc":"Tank: This class has powerful defense to protect teammates. For this class, each time using Basic / Skill attack restore 10 Lethal Pts; each time receiving attacks restore 20 Lethal Pts"},
+{"job":3,"initEnergy":40,"roundEnergy":10,"actionEnergy":10,"onHitEnergy":10,"onKillEnergy":0,"icon":3,"desc":"Assist: This class can enhance own team while weakening enemies. For this class, starts this round with 40 Lethal Pts, each time using Basic / Skill attack/ receiving attack, restore 10 Lethal Pts. Each round auto restore 10 Lethal Pts."},
+{"job":4,"initEnergy":50,"roundEnergy":0,"actionEnergy":20,"onHitEnergy":10,"onKillEnergy":0,"icon":4,"desc":"Healer: This class can heal teammates. For this class, start the battle with 50 Lethal Pts, each time using Basic / Skill attack restore 20 Lethal Pts; each time receiving attack, restore 10 Lethal Pts."}
+]

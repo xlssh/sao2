@@ -1,0 +1,788 @@
+{
+  "version": "2026-09-03",
+  "generatedAt": "2026-09-03T07:38:52.368Z",
+  "base": "data",
+  "count": 130,
+  "files": {
+    "activity": {
+      "file": "cfg_activity.json",
+      "rows": 925,
+      "bytes": 182166,
+      "hash": "7af8250208"
+    },
+    "activity_fair_pvp_hero": {
+      "file": "cfg_activity_fair_pvp_hero.json",
+      "rows": 143,
+      "bytes": 26436,
+      "hash": "43b65f2928"
+    },
+    "activity_forge_class": {
+      "file": "cfg_activity_forge_class.json",
+      "rows": 10,
+      "bytes": 3388,
+      "hash": "1cd64e6668"
+    },
+    "activity_monopoly": {
+      "file": "cfg_activity_monopoly.json",
+      "rows": 20,
+      "bytes": 4066,
+      "hash": "e998fa5eea"
+    },
+    "activity_roulette": {
+      "file": "cfg_activity_roulette.json",
+      "rows": 108,
+      "bytes": 13088,
+      "hash": "614a8d6188"
+    },
+    "activity_seven_day": {
+      "file": "cfg_activity_seven_day.json",
+      "rows": 111,
+      "bytes": 30565,
+      "hash": "3a44e74f54"
+    },
+    "activity_slot": {
+      "file": "cfg_activity_slot.json",
+      "rows": 70,
+      "bytes": 6976,
+      "hash": "3fd26a10ce"
+    },
+    "activity_step": {
+      "file": "cfg_activity_step.json",
+      "rows": 797,
+      "bytes": 197680,
+      "hash": "60c272843f"
+    },
+    "activity_template": {
+      "file": "cfg_activity_template.json",
+      "rows": 111,
+      "bytes": 53942,
+      "hash": "562969781d"
+    },
+    "activity_treasure": {
+      "file": "cfg_activity_treasure.json",
+      "rows": 24,
+      "bytes": 2673,
+      "hash": "b6ba5b6883"
+    },
+    "activity_treasure_especial": {
+      "file": "cfg_activity_treasure_especial.json",
+      "rows": 22,
+      "bytes": 2277,
+      "hash": "5d14ab9b33"
+    },
+    "adventure_buff": {
+      "file": "cfg_adventure_buff.json",
+      "rows": 203,
+      "bytes": 66549,
+      "hash": "7c125793b4"
+    },
+    "advert": {
+      "file": "cfg_advert.json",
+      "rows": 1,
+      "bytes": 186,
+      "hash": "2aedd8fde0"
+    },
+    "arena_reward": {
+      "file": "cfg_arena_reward.json",
+      "rows": 39,
+      "bytes": 4936,
+      "hash": "00b85513cc"
+    },
+    "arena_robot": {
+      "file": "cfg_arena_robot.json",
+      "rows": 1000,
+      "bytes": 25098,
+      "hash": "a4bee979dd"
+    },
+    "army": {
+      "file": "cfg_army.json",
+      "rows": 3211,
+      "bytes": 266388,
+      "hash": "45f6e832dd"
+    },
+    "boost": {
+      "file": "cfg_boost.json",
+      "rows": 6,
+      "bytes": 2664,
+      "hash": "86240a0bf6"
+    },
+    "boss": {
+      "file": "cfg_boss.json",
+      "rows": 126,
+      "bytes": 60963,
+      "hash": "fa83cbeeb3"
+    },
+    "challenge": {
+      "file": "cfg_challenge.json",
+      "rows": 63,
+      "bytes": 21417,
+      "hash": "3465c21379"
+    },
+    "chapter": {
+      "file": "cfg_chapter.json",
+      "rows": 237,
+      "bytes": 32750,
+      "hash": "355f00ee46"
+    },
+    "chapter_reward": {
+      "file": "cfg_chapter_reward.json",
+      "rows": 408,
+      "bytes": 44609,
+      "hash": "6de7b2d457"
+    },
+    "check_in": {
+      "file": "cfg_check_in.json",
+      "rows": 31,
+      "bytes": 1834,
+      "hash": "7401fb08ba"
+    },
+    "chest": {
+      "file": "cfg_chest.json",
+      "rows": 300,
+      "bytes": 40438,
+      "hash": "1d9c9ca292"
+    },
+    "coliseum": {
+      "file": "cfg_coliseum.json",
+      "rows": 26,
+      "bytes": 3735,
+      "hash": "5011c76775"
+    },
+    "coliseum_guild": {
+      "file": "cfg_coliseum_guild.json",
+      "rows": 7,
+      "bytes": 744,
+      "hash": "c28a183df7"
+    },
+    "coliseum_guild_rank": {
+      "file": "cfg_coliseum_guild_rank.json",
+      "rows": 10,
+      "bytes": 892,
+      "hash": "39c197c7e6"
+    },
+    "coliseum_rank": {
+      "file": "cfg_coliseum_rank.json",
+      "rows": 50,
+      "bytes": 3819,
+      "hash": "3444f74aaa"
+    },
+    "conquest": {
+      "file": "cfg_conquest.json",
+      "rows": 36,
+      "bytes": 14832,
+      "hash": "c1be25424d"
+    },
+    "cruise": {
+      "file": "cfg_cruise.json",
+      "rows": 15,
+      "bytes": 2860,
+      "hash": "b22a325a55"
+    },
+    "cruise_buff": {
+      "file": "cfg_cruise_buff.json",
+      "rows": 99,
+      "bytes": 13190,
+      "hash": "0c13a26a9e"
+    },
+    "data_max": {
+      "file": "cfg_data_max.json",
+      "rows": 13,
+      "bytes": 527,
+      "hash": "be2b66b3f7"
+    },
+    "drama": {
+      "file": "cfg_drama.json",
+      "rows": 453,
+      "bytes": 39039,
+      "hash": "8c5271c445"
+    },
+    "drama_word": {
+      "file": "cfg_drama_word.json",
+      "rows": 2220,
+      "bytes": 415514,
+      "hash": "08035011a9"
+    },
+    "enemy": {
+      "file": "cfg_enemy.json",
+      "rows": 2055,
+      "bytes": 171837,
+      "hash": "dc5d906164"
+    },
+    "equipment": {
+      "file": "cfg_equipment.json",
+      "rows": 1776,
+      "bytes": 1222034,
+      "hash": "d05fc02f71"
+    },
+    "equipment_suit": {
+      "file": "cfg_equipment_suit.json",
+      "rows": 12,
+      "bytes": 1373,
+      "hash": "e8f3f2c58f"
+    },
+    "equipment_train": {
+      "file": "cfg_equipment_train.json",
+      "rows": 78,
+      "bytes": 6041,
+      "hash": "7670051846"
+    },
+    "equipment_upgrade": {
+      "file": "cfg_equipment_upgrade.json",
+      "rows": 555,
+      "bytes": 54966,
+      "hash": "18710e3779"
+    },
+    "exam": {
+      "file": "cfg_exam.json",
+      "rows": 800,
+      "bytes": 195605,
+      "hash": "9997c8c707"
+    },
+    "flaunt": {
+      "file": "cfg_flaunt.json",
+      "rows": 131,
+      "bytes": 53600,
+      "hash": "cced696a8b"
+    },
+    "function": {
+      "file": "cfg_function.json",
+      "rows": 122,
+      "bytes": 39495,
+      "hash": "04630ac870"
+    },
+    "gacha": {
+      "file": "cfg_gacha.json",
+      "rows": 59,
+      "bytes": 28278,
+      "hash": "6aac114a0c"
+    },
+    "gacha_preview": {
+      "file": "cfg_gacha_preview.json",
+      "rows": 239,
+      "bytes": 17296,
+      "hash": "0939ee90e8"
+    },
+    "gacha_store": {
+      "file": "cfg_gacha_store.json",
+      "rows": 249,
+      "bytes": 33854,
+      "hash": "962953e7fb"
+    },
+    "gear_level": {
+      "file": "cfg_gear_level.json",
+      "rows": 720,
+      "bytes": 40742,
+      "hash": "00a08ef548"
+    },
+    "gear_master": {
+      "file": "cfg_gear_master.json",
+      "rows": 30,
+      "bytes": 4961,
+      "hash": "c0142525d0"
+    },
+    "gear_star": {
+      "file": "cfg_gear_star.json",
+      "rows": 60,
+      "bytes": 4141,
+      "hash": "9376854b42"
+    },
+    "guide": {
+      "file": "cfg_guide.json",
+      "rows": 145,
+      "bytes": 15969,
+      "hash": "4e0cc3b619"
+    },
+    "guide_book": {
+      "file": "cfg_guide_book.json",
+      "rows": 32,
+      "bytes": 1592,
+      "hash": "19aa539e8f"
+    },
+    "guild": {
+      "file": "cfg_guild.json",
+      "rows": 30,
+      "bytes": 2207,
+      "hash": "316635414c"
+    },
+    "guild_donate": {
+      "file": "cfg_guild_donate.json",
+      "rows": 3,
+      "bytes": 334,
+      "hash": "61009e9711"
+    },
+    "guild_privilege": {
+      "file": "cfg_guild_privilege.json",
+      "rows": 5,
+      "bytes": 975,
+      "hash": "370877abc6"
+    },
+    "guild_tech": {
+      "file": "cfg_guild_tech.json",
+      "rows": 9,
+      "bytes": 1137,
+      "hash": "78d3ce9ff1"
+    },
+    "guild_war_buff": {
+      "file": "cfg_guild_war_buff.json",
+      "rows": 36,
+      "bytes": 5525,
+      "hash": "ba1c1928c9"
+    },
+    "guild_war_rank": {
+      "file": "cfg_guild_war_rank.json",
+      "rows": 25,
+      "bytes": 2811,
+      "hash": "b6de6c6319"
+    },
+    "hero": {
+      "file": "cfg_hero.json",
+      "rows": 84,
+      "bytes": 47298,
+      "hash": "07518e25da"
+    },
+    "hero_friendship_exp": {
+      "file": "cfg_hero_friendship_exp.json",
+      "rows": 30,
+      "bytes": 1459,
+      "hash": "7002a38122"
+    },
+    "hero_grade": {
+      "file": "cfg_hero_grade.json",
+      "rows": 664,
+      "bytes": 147454,
+      "hash": "bfe4843c7b"
+    },
+    "hero_job": {
+      "file": "cfg_hero_job.json",
+      "rows": 4,
+      "bytes": 1256,
+      "hash": "936baf4975"
+    },
+    "hero_level": {
+      "file": "cfg_hero_level.json",
+      "rows": 110,
+      "bytes": 7053,
+      "hash": "7c867fdabb"
+    },
+    "hero_rank": {
+      "file": "cfg_hero_rank.json",
+      "rows": 195,
+      "bytes": 25501,
+      "hash": "62ab7055b0"
+    },
+    "hero_star": {
+      "file": "cfg_hero_star.json",
+      "rows": 15,
+      "bytes": 2713,
+      "hash": "a7cb4ffa82"
+    },
+    "hero_star_plus": {
+      "file": "cfg_hero_star_plus.json",
+      "rows": 128,
+      "bytes": 41583,
+      "hash": "12dfb2a588"
+    },
+    "hero_star_plus_point": {
+      "file": "cfg_hero_star_plus_point.json",
+      "rows": 840,
+      "bytes": 113362,
+      "hash": "d517563d58"
+    },
+    "hero_train": {
+      "file": "cfg_hero_train.json",
+      "rows": 10,
+      "bytes": 941,
+      "hash": "fd65dabae3"
+    },
+    "hero_word": {
+      "file": "cfg_hero_word.json",
+      "rows": 164,
+      "bytes": 14453,
+      "hash": "4f38974221"
+    },
+    "homeland_building": {
+      "file": "cfg_homeland_building.json",
+      "rows": 6,
+      "bytes": 547,
+      "hash": "8623eb9060"
+    },
+    "homeland_building_level": {
+      "file": "cfg_homeland_building_level.json",
+      "rows": 60,
+      "bytes": 10773,
+      "hash": "fb4dab64f4"
+    },
+    "homeland_preview": {
+      "file": "cfg_homeland_preview.json",
+      "rows": 36,
+      "bytes": 1408,
+      "hash": "59edc9ce31"
+    },
+    "item": {
+      "file": "cfg_item.json",
+      "rows": 2390,
+      "bytes": 822833,
+      "hash": "8d2b8cef82"
+    },
+    "item_prov": {
+      "file": "cfg_item_prov.json",
+      "rows": 874,
+      "bytes": 73087,
+      "hash": "a6595919cc"
+    },
+    "mail": {
+      "file": "cfg_mail.json",
+      "rows": 29,
+      "bytes": 5882,
+      "hash": "b0fbc8c8a8"
+    },
+    "name": {
+      "file": "cfg_name.json",
+      "rows": 595,
+      "bytes": 16436,
+      "hash": "d47822f546"
+    },
+    "notice": {
+      "file": "cfg_notice.json",
+      "rows": 39,
+      "bytes": 6520,
+      "hash": "1010f0ae51"
+    },
+    "npc": {
+      "file": "cfg_npc.json",
+      "rows": 167,
+      "bytes": 52431,
+      "hash": "ec8e966a10"
+    },
+    "pet": {
+      "file": "cfg_pet.json",
+      "rows": 28,
+      "bytes": 3858,
+      "hash": "8f4c4c1aeb"
+    },
+    "pet_step": {
+      "file": "cfg_pet_step.json",
+      "rows": 112,
+      "bytes": 25995,
+      "hash": "1a07d9b7ec"
+    },
+    "product": {
+      "file": "cfg_product.json",
+      "rows": 17,
+      "bytes": 5095,
+      "hash": "e46235257e"
+    },
+    "quest": {
+      "file": "cfg_quest.json",
+      "rows": 566,
+      "bytes": 238075,
+      "hash": "b177b78ef4"
+    },
+    "quest_bounty": {
+      "file": "cfg_quest_bounty.json",
+      "rows": 304,
+      "bytes": 75884,
+      "hash": "239585284d"
+    },
+    "quest_loop": {
+      "file": "cfg_quest_loop.json",
+      "rows": 21,
+      "bytes": 1195,
+      "hash": "255d8b93af"
+    },
+    "quest_vitality": {
+      "file": "cfg_quest_vitality.json",
+      "rows": 23,
+      "bytes": 4153,
+      "hash": "fedb410eac"
+    },
+    "quest_wanted": {
+      "file": "cfg_quest_wanted.json",
+      "rows": 39,
+      "bytes": 7837,
+      "hash": "0813f0114a"
+    },
+    "quest_wanted_army": {
+      "file": "cfg_quest_wanted_army.json",
+      "rows": 240,
+      "bytes": 19094,
+      "hash": "73eb287d9c"
+    },
+    "quest_wanted_army_enhance": {
+      "file": "cfg_quest_wanted_army_enhance.json",
+      "rows": 10,
+      "bytes": 1071,
+      "hash": "55f6b25670"
+    },
+    "quest_wanted_reward": {
+      "file": "cfg_quest_wanted_reward.json",
+      "rows": 40,
+      "bytes": 7319,
+      "hash": "cee9126b97"
+    },
+    "questionnaire": {
+      "file": "cfg_questionnaire.json",
+      "rows": 11,
+      "bytes": 1448,
+      "hash": "6c3fefab74"
+    },
+    "raid": {
+      "file": "cfg_raid.json",
+      "rows": 1962,
+      "bytes": 962385,
+      "hash": "d0bdfd5594"
+    },
+    "recommend": {
+      "file": "cfg_recommend.json",
+      "rows": 12,
+      "bytes": 4463,
+      "hash": "ac37baee27"
+    },
+    "ring": {
+      "file": "cfg_ring.json",
+      "rows": 3,
+      "bytes": 670,
+      "hash": "e3ab8c7dec"
+    },
+    "robot": {
+      "file": "cfg_robot.json",
+      "rows": 595,
+      "bytes": 34773,
+      "hash": "677b627de8"
+    },
+    "role_rank": {
+      "file": "cfg_role_rank.json",
+      "rows": 76,
+      "bytes": 14047,
+      "hash": "648685659a"
+    },
+    "scene": {
+      "file": "cfg_scene.json",
+      "rows": 44,
+      "bytes": 7449,
+      "hash": "19053b415f"
+    },
+    "shop": {
+      "file": "cfg_shop.json",
+      "rows": 69,
+      "bytes": 9487,
+      "hash": "d91a4985f7"
+    },
+    "shop_timed": {
+      "file": "cfg_shop_timed.json",
+      "rows": 193,
+      "bytes": 63752,
+      "hash": "5a57dc60ac"
+    },
+    "shop_timed_lottery": {
+      "file": "cfg_shop_timed_lottery.json",
+      "rows": 117,
+      "bytes": 9423,
+      "hash": "1216c9f32a"
+    },
+    "shop_timed_series": {
+      "file": "cfg_shop_timed_series.json",
+      "rows": 33,
+      "bytes": 6255,
+      "hash": "d8b8bbc135"
+    },
+    "shrine": {
+      "file": "cfg_shrine.json",
+      "rows": 3,
+      "bytes": 459,
+      "hash": "d066b694ee"
+    },
+    "shrine_dig": {
+      "file": "cfg_shrine_dig.json",
+      "rows": 1810,
+      "bytes": 235401,
+      "hash": "4092d97747"
+    },
+    "shrine_relic": {
+      "file": "cfg_shrine_relic.json",
+      "rows": 30,
+      "bytes": 5149,
+      "hash": "c5257ae986"
+    },
+    "skill_active": {
+      "file": "cfg_skill_active.json",
+      "rows": 747,
+      "bytes": 1042296,
+      "hash": "d724e9a138"
+    },
+    "skill_active_buff": {
+      "file": "cfg_skill_active_buff.json",
+      "rows": 441,
+      "bytes": 81458,
+      "hash": "ea0f221c7e"
+    },
+    "skill_bond_level": {
+      "file": "cfg_skill_bond_level.json",
+      "rows": 775,
+      "bytes": 104574,
+      "hash": "480f1e77dd"
+    },
+    "skill_buff": {
+      "file": "cfg_skill_buff.json",
+      "rows": 109,
+      "bytes": 96820,
+      "hash": "2d7b709d48"
+    },
+    "skill_level": {
+      "file": "cfg_skill_level.json",
+      "rows": 800,
+      "bytes": 78070,
+      "hash": "3970b5bff1"
+    },
+    "skill_passive": {
+      "file": "cfg_skill_passive.json",
+      "rows": 279,
+      "bytes": 35569,
+      "hash": "55ebc9f858"
+    },
+    "skill_passive_attr": {
+      "file": "cfg_skill_passive_attr.json",
+      "rows": 495,
+      "bytes": 51043,
+      "hash": "a64aa1430c"
+    },
+    "skill_passive_effect": {
+      "file": "cfg_skill_passive_effect.json",
+      "rows": 1821,
+      "bytes": 585147,
+      "hash": "ad1d9f6a0a"
+    },
+    "skill_passive_item": {
+      "file": "cfg_skill_passive_item.json",
+      "rows": 494,
+      "bytes": 101466,
+      "hash": "cdc770fca0"
+    },
+    "smithy_decompose": {
+      "file": "cfg_smithy_decompose.json",
+      "rows": 278,
+      "bytes": 31547,
+      "hash": "402530c133"
+    },
+    "smithy_forge": {
+      "file": "cfg_smithy_forge.json",
+      "rows": 240,
+      "bytes": 42802,
+      "hash": "9f11894b48"
+    },
+    "smithy_forge_equipment": {
+      "file": "cfg_smithy_forge_equipment.json",
+      "rows": 153,
+      "bytes": 34349,
+      "hash": "2990f12546"
+    },
+    "step": {
+      "file": "cfg_step.json",
+      "rows": 135,
+      "bytes": 4934,
+      "hash": "edc6d05d24"
+    },
+    "steward": {
+      "file": "cfg_steward.json",
+      "rows": 4,
+      "bytes": 1625,
+      "hash": "a244233f31"
+    },
+    "steward_level": {
+      "file": "cfg_steward_level.json",
+      "rows": 400,
+      "bytes": 42947,
+      "hash": "ae746f7057"
+    },
+    "strategy": {
+      "file": "cfg_strategy.json",
+      "rows": 33,
+      "bytes": 5278,
+      "hash": "0c6ce12ed2"
+    },
+    "strategy_buff": {
+      "file": "cfg_strategy_buff.json",
+      "rows": 10,
+      "bytes": 1860,
+      "hash": "54942304fb"
+    },
+    "strategy_flag": {
+      "file": "cfg_strategy_flag.json",
+      "rows": 27,
+      "bytes": 8031,
+      "hash": "67a0ad5e56"
+    },
+    "strategy_hero": {
+      "file": "cfg_strategy_hero.json",
+      "rows": 112,
+      "bytes": 23314,
+      "hash": "7a68cba292"
+    },
+    "strategy_ratio": {
+      "file": "cfg_strategy_ratio.json",
+      "rows": 20,
+      "bytes": 994,
+      "hash": "5933ba9bb4"
+    },
+    "strategy_robot": {
+      "file": "cfg_strategy_robot.json",
+      "rows": 60,
+      "bytes": 4571,
+      "hash": "4290dc7f80"
+    },
+    "swop": {
+      "file": "cfg_swop.json",
+      "rows": 1049,
+      "bytes": 195496,
+      "hash": "e612e7cb0e"
+    },
+    "swop_refresh": {
+      "file": "cfg_swop_refresh.json",
+      "rows": 13,
+      "bytes": 1575,
+      "hash": "f70cace8f7"
+    },
+    "talent": {
+      "file": "cfg_talent.json",
+      "rows": 9,
+      "bytes": 933,
+      "hash": "c411716fe5"
+    },
+    "trial": {
+      "file": "cfg_trial.json",
+      "rows": 60,
+      "bytes": 12234,
+      "hash": "acf81b0167"
+    },
+    "vip": {
+      "file": "cfg_vip.json",
+      "rows": 16,
+      "bytes": 9263,
+      "hash": "455112d3ce"
+    },
+    "vip_privilege": {
+      "file": "cfg_vip_privilege.json",
+      "rows": 20,
+      "bytes": 1817,
+      "hash": "3c050d99cc"
+    },
+    "welfare": {
+      "file": "cfg_welfare.json",
+      "rows": 161,
+      "bytes": 24074,
+      "hash": "5a22477a35"
+    },
+    "welfare_code": {
+      "file": "cfg_welfare_code.json",
+      "rows": 9,
+      "bytes": 278,
+      "hash": "75b10f845e"
+    },
+    "world_boss_rank": {
+      "file": "cfg_world_boss_rank.json",
+      "rows": 530,
+      "bytes": 53123,
+      "hash": "86d2a4bffe"
+    }
+  }
+}

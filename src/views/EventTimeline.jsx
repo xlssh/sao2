@@ -3,7 +3,11 @@ import { useGameData } from '../hooks/useGameData';
 import { Calendar, ShieldAlert, Clock, Filter, Info, Server, HelpCircle } from 'lucide-react';
 
 export default function EventTimeline() {
-  const { activities, activityTemplates, loading, error } = useGameData();
+  const { activities, activityTemplates, activitySteps, loading, error } = useGameData();
+
+  const stepsFor = (templateId) => (activitySteps || [])
+    .filter((s) => s.cfgActivityTemplateId === templateId)
+    .sort((a, b) => a.step - b.step);
   
   // Default launch date is 7 days ago, making today "Server Day 8"
   const defaultLaunchDate = useMemo(() => {
@@ -354,6 +358,33 @@ export default function EventTimeline() {
                     {selectedActivity.desc1 || 'No tactical briefing coordinates provided.'}
                   </div>
                 </div>
+
+                {/* Phase steps: what to do + claim (cfg_activity_step) */}
+                {(() => {
+                  const steps = stepsFor(selectedActivity.cfgActivityTemplateId);
+                  if (steps.length === 0) return null;
+                  return (
+                    <div className="space-y-2">
+                      <span className="text-sao-blue font-bold">📶 PHASE MILESTONES ({steps.length})</span>
+                      <div className="space-y-1.5 max-h-[220px] overflow-y-auto pr-1">
+                        {steps.map((s) => (
+                          <div key={s.recordId} className="bg-sao-dark/40 border border-sao-border p-2.5 rounded font-mono text-[10px]">
+                            <div className="flex justify-between text-slate-300">
+                              <span className="font-bold">{s.prefix || `Step ${s.step}`} {s.value1 ? `${s.value1}` : ''} {s.suffix || ''}</span>
+                              <span className="text-slate-500">×{s.maxAcquireCount || 1}</span>
+                            </div>
+                            {(s.items?.length > 0) && (
+                              <div className="text-sao-green mt-0.5">↳ {(s.items || []).map((id, i) => `#${id}×${(s.itemAmounts || [])[i]}`).join(' · ')}</div>
+                            )}
+                            {(s.costItems?.length > 0) && (
+                              <div className="text-sao-orange mt-0.5">cost {(s.costItems || []).map((id, i) => `#${id}×${(s.costItemAmounts || [])[i]}`).join(' · ')}</div>
+                            )}
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  );
+                })()}
 
                 {/* Sub activity nodes linked to it */}
                 {selectedActivity.subActivityIds && selectedActivity.subActivityIds.length > 0 && (

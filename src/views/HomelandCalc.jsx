@@ -12,7 +12,14 @@ const BUILDING_NAMES = {
 };
 
 export default function HomelandCalc() {
-  const { homelandBuildings, homelandLevels, loading, error } = useGameData();
+  const { homelandBuildings, homelandLevels, homelandPreviews, stewards, stewardLevels, items, loading, error } = useGameData();
+  const [showExtra, setShowExtra] = useState(false);
+
+  const itemName = useMemo(() => {
+    const m = {};
+    (items || []).forEach((i) => { m[i.cfgItemId] = i.name; });
+    return (id) => m[id] || `#${id}`;
+  }, [items]);
 
   const [selectedType, setSelectedPart] = useState(1); // Default: House
   const [currentLvl, setCurrentLvl] = useState(1);
@@ -226,6 +233,32 @@ export default function HomelandCalc() {
             </div>
           </div>
         </div>
+      </div>
+
+      <div className="bg-[#0c1322] border border-[#1f2e46] p-4 rounded-lg">
+        <button onClick={() => setShowExtra((s) => !s)} className="w-full flex items-center justify-between text-xs font-bold text-slate-200 uppercase">
+          <span>🏡 Drop previews ({homelandPreviews?.length || 0}) · Stewards ({stewards?.length || 0})</span>
+          <span className="text-sao-blue font-mono text-[10px]">{showExtra ? 'COLLAPSE' : 'EXPAND'}</span>
+        </button>
+        {showExtra && (
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 mt-3 text-xs font-mono">
+            <div className="max-h-56 overflow-y-auto">
+              {(homelandPreviews || []).filter((p) => p.type === selectedType).map((p, i) => (
+                <div key={i} className="flex justify-between border-b border-[#1f2e46]/40 py-1 text-slate-400">
+                  <span>{itemName(p.cfgItemId)}</span><span className="text-slate-500">Lv {p.level}</span>
+                </div>
+              ))}
+            </div>
+            <div className="max-h-56 overflow-y-auto">
+              {(stewards || []).map((s) => (
+                <div key={s.cfgStewardId} className="border-b border-[#1f2e46]/40 py-1 text-slate-400">
+                  Steward #{s.cfgStewardId} Q{s.quality} · {itemName(s.itemId1)}×{s.itemAmount1}
+                  <span className="text-slate-600"> · {(stewardLevels || []).filter((l) => l.quality === s.quality).length} levels</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </div>
   );

@@ -20,23 +20,30 @@ const PART_NAMES = {
   6: { name: 'Legguards', icon: Shield }
 };
 
+import { useSearchParams } from 'react-router-dom';
+import CostPlanner from './CostPlanner';
+
 export default function SmithyForge() {
   const { equipments, equipmentSuits, loading, error } = useGameData();
+  const [params] = useSearchParams();
 
-  const [activeTab, setActiveTab] = useState('suits'); // 'suits' | 'equipment'
+  const [activeTab, setActiveTab] = useState(params.get('q') ? 'equipment' : 'suits'); // 'suits' | 'equipment'
   const [selectedSuit, setSelectedSuit] = useState(null);
-  const [selectedPart, setSelectedPart] = useState(1); // Default filter: Weapon
+  const [selectedPart, setSelectedPart] = useState(parseInt(params.get('part') || '1', 10) || 1); // Default filter: Weapon
   const [selectedEquip, setSelectedEquip] = useState(null);
 
-  // Filter equipments by part slot
+  // Filter equipments by part slot (+ optional ?q= deep link from global search)
+  const deepQ = (params.get('q') || '').toLowerCase();
   const filteredEquipments = useMemo(() => {
     if (!equipments) return [];
     return equipments.filter(eq => {
       // Hide test/dummy gear
       if (!eq.name || eq.name.includes('test')) return false;
-      return eq.part === selectedPart;
+      if (eq.part !== selectedPart) return false;
+      if (deepQ && !eq.name.toLowerCase().includes(deepQ)) return false;
+      return true;
     }).sort((a, b) => b.quality - a.quality || a.cfgEquipmentId - b.cfgEquipmentId);
-  }, [equipments, selectedPart]);
+  }, [equipments, selectedPart, deepQ]);
 
   // Set default selected suit/equip on load
   React.useEffect(() => {
@@ -94,9 +101,22 @@ export default function SmithyForge() {
         >
           🔨 Weaponry & Accessories
         </button>
+        <button
+          onClick={() => setActiveTab('costs')}
+          className={`px-6 py-2 text-xs uppercase tracking-wider font-bold border-t border-x transition-all duration-300 ${
+            activeTab === 'costs'
+              ? 'bg-sao-slate border-sao-blue text-sao-blue shadow-sao-glow'
+              : 'border-transparent text-slate-400 hover:text-slate-200 hover:bg-sao-slate/20'
+          } sao-clip-tab`}
+          style={{ marginBottom: '-1px' }}
+        >
+          🧮 Cost Planner
+        </button>
       </div>
 
-      {activeTab === 'suits' ? (
+      {activeTab === 'costs' ? (
+        <CostPlanner />
+      ) : activeTab === 'suits' ? (
         /* SUITS VIEW */
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
           {/* Suit Directory Grid (Left) */}

@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { useGameData } from '../hooks/useGameData';
 import { ShoppingBag, Search, Tag, DollarSign } from 'lucide-react';
 
@@ -22,7 +23,8 @@ export default function MerchantShop() {
   const { shops, items, loading, error } = useGameData();
 
   const [selectedShopType, setSelectedShopType] = useState(1); // Default: Diamond Store
-  const [search, setSearch] = useState('');
+  const [params] = useSearchParams();
+  const [search, setSearch] = useState(params.get('q') || '');
 
   // Index items map for lightning-fast lookups
   const itemsMap = useMemo(() => {

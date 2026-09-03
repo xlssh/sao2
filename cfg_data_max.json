@@ -1,0 +1,15 @@
+[
+{"dataType":1,"maxValue":20,"desc":""},
+{"dataType":2,"maxValue":4,"desc":""},
+{"dataType":11,"maxValue":20,"desc":""},
+{"dataType":21,"maxValue":10,"desc":""},
+{"dataType":22,"maxValue":10,"desc":""},
+{"dataType":31,"maxValue":1,"desc":""},
+{"dataType":41,"maxValue":2,"desc":""},
+{"dataType":42,"maxValue":2,"desc":""},
+{"dataType":43,"maxValue":2,"desc":""},
+{"dataType":51,"maxValue":1,"desc":""},
+{"dataType":61,"maxValue":31,"desc":""},
+{"dataType":62,"maxValue":30,"desc":""},
+{"dataType":63,"maxValue":30,"desc":""}
+]

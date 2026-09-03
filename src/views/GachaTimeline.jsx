@@ -1,5 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { useGameData } from '../hooks/useGameData';
+import { parseRateString, expectedPulls, formatNum } from '../lib/calc';
 import { Calendar, Compass, Sparkles, TrendingUp, HelpCircle, RefreshCw, Star, Info, Zap, List } from 'lucide-react';
 
 const ELEMENTS = {
@@ -10,7 +11,7 @@ const ELEMENTS = {
 };
 
 export default function GachaTimeline() {
-  const { gachas, heroes, gachaStores, loading, error } = useGameData();
+  const { gachas, heroes, gachaStores, gachaPreviews, items, loading, error } = useGameData();
 
   const [simulationBanner, setSimulationBanner] = useState(null);
   const [summonResults, setSummonResults] = useState([]);
@@ -111,16 +112,49 @@ export default function GachaTimeline() {
     }
   }, [banners, simulationBanner]);
 
-  // Gacha Summon Simulator Logic
+  // Real per-banner rates from cfg_gacha (rate2..rate5 strings), fallback to legacy sim rates.
+  const bannerRates = useMemo(() => {
+    if (!simulationBanner) return { ur: 0.0022, ssr: 0.0196, sr: 0.2507, r: 0.7275 };
+    const r5 = parseRateString(simulationBanner.rate5);
+    const r4 = parseRateString(simulationBanner.rate4);
+    const r3 = parseRateString(simulationBanner.rate3);
+    const r2 = parseRateString(simulationBanner.rate2);
+    const sum = r5 + r4 + r3 + r2;
+    if (sum <= 0) return { ur: 0.0022, ssr: 0.0196, sr: 0.2507, r: 0.7275 };
+    return { ur: r5 / sum, ssr: r4 / sum, sr: r3 / sum, r: r2 / sum };
+  }, [simulationBanner]);
+
+  // Per-hero rate-up table for the active banner (cfg_gacha_preview).
+  const bannerHeroRates = useMemo(() => {
+    if (!simulationBanner || !gachaPreviews) return [];
+    return gachaPreviews
+      .filter((p) => p.cfgGachaId === simulationBanner.cfgGachaId)
+      .map((p) => ({ ...p, hero: (heroes || []).find((h) => h.cfgHeroId === p.cfgHeroId) }))
+      .sort((a, b) => (b.isUp ? 1 : 0) - (a.isUp ? 1 : 0));
+  }, [simulationBanner, gachaPreviews, heroes]);
+
+  const pity = useMemo(() => {
+    if (!simulationBanner) return null;
+    const count = simulationBanner.gachaFlagCount || 0;
+    if (!count) return null;
+    const hero = (heroes || []).find((h) => h.cfgHeroId === simulationBanner.gachaFlagHeroId);
+    return {
+      count,
+      heroName: hero ? hero.name : (simulationBanner.gachaFlagHeroId ? `#${simulationBanner.gachaFlagHeroId}` : 'rate-up hero'),
+      init: simulationBanner.gachaFlagInitRatio || 0,
+      add: simulationBanner.gachaFlagAddRatio || 0,
+    };
+  }, [simulationBanner, heroes]);
+
+  const pullCost = useMemo(() => {
+    if (!simulationBanner || !items) return null;
+    const cur = items.find((i) => i.cfgItemId === simulationBanner.consumeItemId);
+    return { id: simulationBanner.consumeItemId, name: cur ? cur.name : (simulationBanner.consumeItemId ? `#${simulationBanner.consumeItemId}` : 'Diamonds ×200 / pull') };
+  }, [simulationBanner, items]);
+
+  // Gacha Summon Simulator Logic (uses the banner's real rank rates)
   const handleSummon = (count) => {
     if (!simulationBanner || !heroes) return;
-
-    const bannerRates = {
-      ur: 0.0022,    
-      ssr: 0.0196,   
-      sr: 0.2507,    
-      r: 0.7275      
-    };
 
     const urPool = heroes.filter(h => h.rank === 5 && !h.hidden);
     const ssrPool = heroes.filter(h => h.rank === 4 && !h.hidden);
@@ -293,11 +327,11 @@ export default function GachaTimeline() {
                   <span className="font-bold text-slate-200">{totalSummons}</span>
                 </div>
                 <div className="border-r border-[#1f2e46]/50">
-                  <span className="text-slate-500 text-[9px] uppercase block">UR Pulls (0.22%)</span>
+                  <span className="text-slate-500 text-[9px] uppercase block">UR Pulls ({(bannerRates.ur * 100).toFixed(2)}%)</span>
                   <span className="font-bold text-sao-red">{urCount}</span>
                 </div>
                 <div>
-                  <span className="text-slate-500 text-[9px] uppercase block">SSR Pulls (1.96%)</span>
+                  <span className="text-slate-500 text-[9px] uppercase block">SSR Pulls ({(bannerRates.ssr * 100).toFixed(2)}%)</span>
                   <span className="font-bold text-sao-orange">{ssrCount}</span>
                 </div>
               </div>
@@ -354,25 +388,56 @@ export default function GachaTimeline() {
                 )}
               </div>
 
-              {/* Banner Details Info panel */}
+              {/* Banner Details Info panel (real datamined odds) */}
               <div className="bg-[#060914]/60 border border-[#1f2e46] rounded p-3 text-[10px] text-slate-500 font-mono space-y-1">
                 <div className="flex justify-between">
-                  <span>Banner rate standard (UR / 5★)</span>
-                  <span className="text-sao-red">0.22%</span>
+                  <span>UR / 5★ (banner rate5)</span>
+                  <span className="text-sao-red">{simulationBanner.rate5 || '—'} → sim {(bannerRates.ur * 100).toFixed(2)}%</span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Banner rate standard (SSR / 4★)</span>
-                  <span className="text-sao-orange">1.96%</span>
+                  <span>SSR / 4★ (banner rate4)</span>
+                  <span className="text-sao-orange">{simulationBanner.rate4 || '—'} → sim {(bannerRates.ssr * 100).toFixed(2)}%</span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Standard pull consumable ID</span>
-                  <span>{simulationBanner.consumeItemId}</span>
+                  <span>SR / 3★ (banner rate3)</span>
+                  <span>{simulationBanner.rate3 || '—'}</span>
+                </div>
+                <div className="flex justify-between">
+                  <span>R / 2★ (banner rate2)</span>
+                  <span>{simulationBanner.rate2 || '—'}</span>
+                </div>
+                <div className="flex justify-between">
+                  <span>Pull cost</span>
+                  <span>{pullCost?.name} (~200/pull, 950×10)</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Free Intervals Period</span>
                   <span>{simulationBanner.freeIntervalHours ? `${simulationBanner.freeIntervalHours}h` : 'Disabled'}</span>
                 </div>
+                {pity ? (
+                  <div className="flex justify-between">
+                    <span>Pity: {pity.heroName} in {pity.count}</span>
+                    <span className="text-sao-green">E[pulls] ≈ {formatNum(Math.round(expectedPulls(parseRateString(simulationBanner.rate5)) || pity.count))}</span>
+                  </div>
+                ) : (
+                  <div className="flex justify-between"><span>Pity</span><span>No hard pity on this banner</span></div>
+                )}
               </div>
+
+              {/* Rate-up heroes table */}
+              {bannerHeroRates.length > 0 && (
+                <div className="space-y-1.5 border-t border-[#1f2e46]/40 pt-4">
+                  <span className="text-[10px] text-sao-blue font-bold uppercase tracking-wider block">⭐ RATE-UP HEROES ({bannerHeroRates.length})</span>
+                  <div className="space-y-1 max-h-[150px] overflow-y-auto bg-[#060914]/80 p-3 border border-[#1f2e46] rounded font-mono text-[10px]">
+                    {bannerHeroRates.slice(0, 30).map((p, i) => (
+                      <div key={i} className="flex justify-between py-0.5 border-b border-[#1f2e46]/10">
+                        <span className={p.isUp ? 'text-sao-gold font-bold' : 'text-slate-300'}>{p.isUp ? '▲ ' : ''}{p.hero ? p.hero.name : `#${p.cfgHeroId}`}</span>
+                        <span className="text-slate-400">{p.displayRate}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
 
               {/* Collapsible Drop Pools Inspector (NEW DETAILED FEATURE!) */}
               <div className="space-y-1.5 border-t border-[#1f2e46]/40 pt-4">
