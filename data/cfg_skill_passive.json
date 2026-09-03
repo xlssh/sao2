@@ -85,6 +85,8 @@
 {"cfgSkillPassiveId":4205,"name":"Demon slayer's mark","type":5,"icon":4205,"items":[40101,40201,40402,40102,40202,40203,40103],"itemsOpen":[1,2,3,4,5,6,7]},
 {"cfgSkillPassiveId":4206,"name":"Bestial Breath","type":5,"icon":4206,"items":[40401,40501,40101,40102,40402,40502,40503],"itemsOpen":[1,2,3,4,5,6,7]},
 {"cfgSkillPassiveId":4207,"name":"Demon slayer's mark","type":5,"icon":4207,"items":[40201,40101,41001,40202,41002,40602,40203],"itemsOpen":[1,2,3,4,5,6,7]},
+{"cfgSkillPassiveId":4208,"name":"Hashira Training","type":5,"icon":4208,"items":[40101,40201,40402,40102,40202,40403,40103],"itemsOpen":[1,2,3,4,5,6,7]},
+{"cfgSkillPassiveId":9026,"name":"Demon's Blood","type":5,"icon":9026,"items":[9026],"itemsOpen":[0]},
 {"cfgSkillPassiveId":167,"name":"Energy Blooming","type":6,"icon":10001,"items":[167,1671,1672,1673],"itemsOpen":[2,3,4,5]},
 {"cfgSkillPassiveId":267,"name":"Wind of Hope","type":6,"icon":10002,"items":[267,2671,2672,2673],"itemsOpen":[2,3,4,5]},
 {"cfgSkillPassiveId":367,"name":"Water Flow Roars","type":6,"icon":10003,"items":[367,3671,3672,3673],"itemsOpen":[2,3,4,5]},
@@ -169,6 +171,7 @@
 {"cfgSkillPassiveId":12057,"name":"Mist breathing","type":6,"icon":12057,"items":[12057,120571,120572,120573],"itemsOpen":[5,5,5,5]},
 {"cfgSkillPassiveId":12067,"name":"Bestial Stamina","type":6,"icon":12067,"items":[12067,120671,120672,120673],"itemsOpen":[4,4,5,5]},
 {"cfgSkillPassiveId":12077,"name":"Hashiro of fire","type":6,"icon":12077,"items":[12077,120771,120772,120773],"itemsOpen":[5,5,5,5]},
+{"cfgSkillPassiveId":12087,"name":"Stone Breathing","type":6,"icon":12087,"items":[12087,120871,120872,120873],"itemsOpen":[5,5,5,5]},
 {"cfgSkillPassiveId":6001,"name":"Battle Core I","type":5,"icon":6001,"items":[6001],"itemsOpen":[0]},
 {"cfgSkillPassiveId":6002,"name":"Battle Core II","type":5,"icon":6002,"items":[6002],"itemsOpen":[0]},
 {"cfgSkillPassiveId":6003,"name":"Battle Core III","type":5,"icon":6003,"items":[6003],"itemsOpen":[0]},
@@ -276,6 +279,5 @@
 {"cfgSkillPassiveId":24015,"name":"Power of Bond","type":5,"icon":24001,"items":[24015],"itemsOpen":[0]},
 {"cfgSkillPassiveId":24016,"name":"Power of Bond","type":5,"icon":24001,"items":[24016],"itemsOpen":[0]},
 {"cfgSkillPassiveId":24017,"name":"Power of Bond","type":5,"icon":24001,"items":[24017],"itemsOpen":[0]},
-{"cfgSkillPassiveId":25001,"name":"Power of Will","type":5,"icon":25001,"items":[25001],"itemsOpen":[0]},
-{"cfgSkillPassiveId":9026,"name":"Demon's Blood","type":5,"icon":9026,"items":[9026],"itemsOpen":[0]}
+{"cfgSkillPassiveId":25001,"name":"Power of Will","type":5,"icon":25001,"items":[25001],"itemsOpen":[0]}
 ]

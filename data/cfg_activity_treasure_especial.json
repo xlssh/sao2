@@ -11,7 +11,7 @@
 {"cfgTreasureEspecialId":110,"cfgActivityTemplateId":310004,"minStep":6,"cfgItemId":2746,"amount":60},
 {"cfgTreasureEspecialId":111,"cfgActivityTemplateId":310004,"minStep":7,"cfgItemId":2462,"amount":15},
 {"cfgTreasureEspecialId":112,"cfgActivityTemplateId":310004,"minStep":8,"cfgItemId":2468,"amount":50},
-{"cfgTreasureEspecialId":113,"cfgActivityTemplateId":310004,"minStep":9,"cfgItemId":3206,"amount":20},
+{"cfgTreasureEspecialId":113,"cfgActivityTemplateId":310004,"minStep":9,"cfgItemId":3201,"amount":20},
 {"cfgTreasureEspecialId":114,"cfgActivityTemplateId":310004,"minStep":10,"cfgItemId":2421,"amount":50},
 {"cfgTreasureEspecialId":115,"cfgActivityTemplateId":310004,"minStep":11,"cfgItemId":20078,"amount":1},
 {"cfgTreasureEspecialId":116,"cfgActivityTemplateId":310004,"minStep":12,"cfgItemId":20052,"amount":1},
@@ -19,6 +19,6 @@
 {"cfgTreasureEspecialId":118,"cfgActivityTemplateId":310004,"minStep":14,"cfgItemId":3108,"amount":10},
 {"cfgTreasureEspecialId":119,"cfgActivityTemplateId":310004,"minStep":14,"cfgItemId":3104,"amount":10},
 {"cfgTreasureEspecialId":120,"cfgActivityTemplateId":310004,"minStep":14,"cfgItemId":3105,"amount":10},
-{"cfgTreasureEspecialId":121,"cfgActivityTemplateId":310004,"minStep":14,"cfgItemId":3205,"amount":10},
+{"cfgTreasureEspecialId":121,"cfgActivityTemplateId":310004,"minStep":14,"cfgItemId":3207,"amount":10},
 {"cfgTreasureEspecialId":122,"cfgActivityTemplateId":310004,"minStep":15,"cfgItemId":91021,"amount":1}
 ]

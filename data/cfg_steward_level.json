@@ -1,5 +1,5 @@
 [
-{"recordId":1,"quality":2,"level":1,"costItems":[],"costItemAmounts":[],"ratio":1},
+{"recordId":1,"quality":2,"level":1,"costItems":[0,0],"costItemAmounts":[0,0],"ratio":1},
 {"recordId":2,"quality":2,"level":2,"costItems":[2538,1001],"costItemAmounts":[5,10000],"ratio":1.03},
 {"recordId":3,"quality":2,"level":3,"costItems":[2538,1001],"costItemAmounts":[6,12000],"ratio":1.06},
 {"recordId":4,"quality":2,"level":4,"costItems":[2538,1001],"costItemAmounts":[7,14000],"ratio":1.09},

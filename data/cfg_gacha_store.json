@@ -243,9 +243,9 @@
 {"cfgGachaStoreId":10072,"cfgGachaId":1001,"range":1,"flag":false,"cfgItemId":4204,"amount":1,"openLevel":1,"weight":5,"noticeType":0},
 {"cfgGachaStoreId":10073,"cfgGachaId":1001,"range":1,"flag":false,"cfgItemId":4205,"amount":1,"openLevel":1,"weight":2,"noticeType":0},
 {"cfgGachaStoreId":10074,"cfgGachaId":1001,"range":1,"flag":false,"cfgItemId":4206,"amount":1,"openLevel":1,"weight":5,"noticeType":0},
-{"cfgGachaStoreId":10075,"cfgGachaId":1001,"range":1,"flag":false,"cfgItemId":4048,"amount":1,"openLevel":1,"weight":5,"noticeType":0},
-{"cfgGachaStoreId":10076,"cfgGachaId":1001,"range":1,"flag":false,"cfgItemId":4049,"amount":1,"openLevel":1,"weight":5,"noticeType":0},
-{"cfgGachaStoreId":10077,"cfgGachaId":1001,"range":1,"flag":false,"cfgItemId":4050,"amount":1,"openLevel":1,"weight":5,"noticeType":0},
-{"cfgGachaStoreId":10078,"cfgGachaId":1001,"range":1,"flag":false,"cfgItemId":4051,"amount":1,"openLevel":1,"weight":5,"noticeType":0},
-{"cfgGachaStoreId":10079,"cfgGachaId":1001,"range":1,"flag":false,"cfgItemId":4207,"amount":1,"openLevel":1,"weight":0,"noticeType":105}
+{"cfgGachaStoreId":10075,"cfgGachaId":1001,"range":1,"flag":false,"cfgItemId":4048,"amount":1,"openLevel":1,"weight":0,"noticeType":0},
+{"cfgGachaStoreId":10076,"cfgGachaId":1001,"range":1,"flag":false,"cfgItemId":4049,"amount":1,"openLevel":1,"weight":0,"noticeType":0},
+{"cfgGachaStoreId":10077,"cfgGachaId":1001,"range":1,"flag":false,"cfgItemId":4050,"amount":1,"openLevel":1,"weight":0,"noticeType":0},
+{"cfgGachaStoreId":10078,"cfgGachaId":1001,"range":1,"flag":false,"cfgItemId":4051,"amount":1,"openLevel":1,"weight":0,"noticeType":0},
+{"cfgGachaStoreId":10079,"cfgGachaId":1001,"range":1,"flag":false,"cfgItemId":4207,"amount":1,"openLevel":1,"weight":2,"noticeType":105}
 ]

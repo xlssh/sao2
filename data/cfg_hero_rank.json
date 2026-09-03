@@ -193,5 +193,6 @@
 {"recordId":12051,"cfgHeroId":1205,"rank":5,"attrs":[2259,1532,613,621,733,6,0,1,1,0,0,0],"items":[0],"itemAmounts":[0]},
 {"recordId":12061,"cfgHeroId":1206,"rank":4,"attrs":[2273,640,792,593,810,5,0,1,3,0,10,30],"items":[0],"itemAmounts":[0]},
 {"recordId":12062,"cfgHeroId":1206,"rank":5,"attrs":[2849,780,948,718,988,5,0,1,3,0,10,30],"items":[3206,2747],"itemAmounts":[210,210]},
-{"recordId":12071,"cfgHeroId":1207,"rank":5,"attrs":[2421,1611,538,581,573,8,0,3,1,0,35,10],"items":[0],"itemAmounts":[0]}
+{"recordId":12071,"cfgHeroId":1207,"rank":5,"attrs":[2421,1611,538,581,573,8,0,3,1,0,35,10],"items":[0],"itemAmounts":[0]},
+{"recordId":12081,"cfgHeroId":1208,"rank":5,"attrs":[2821,611,1083,581,1209,8,0,3,1,0,0,0],"items":[0],"itemAmounts":[0]}
 ]

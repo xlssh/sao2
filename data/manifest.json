@@ -1,14 +1,14 @@
 {
   "version": "2026-09-03",
-  "generatedAt": "2026-09-03T07:47:30.675Z",
+  "generatedAt": "2026-09-03T07:57:05.643Z",
   "base": "data",
-  "count": 130,
+  "count": 133,
   "files": {
     "activity": {
       "file": "cfg_activity.json",
-      "rows": 925,
-      "bytes": 182166,
-      "hash": "7af8250208"
+      "rows": 993,
+      "bytes": 195637,
+      "hash": "a9485b124c"
     },
     "activity_fair_pvp_hero": {
       "file": "cfg_activity_fair_pvp_hero.json",
@@ -25,8 +25,8 @@
     "activity_monopoly": {
       "file": "cfg_activity_monopoly.json",
       "rows": 20,
-      "bytes": 4066,
-      "hash": "e998fa5eea"
+      "bytes": 3968,
+      "hash": "d705b87cc3"
     },
     "activity_roulette": {
       "file": "cfg_activity_roulette.json",
@@ -50,13 +50,13 @@
       "file": "cfg_activity_step.json",
       "rows": 797,
       "bytes": 197680,
-      "hash": "60c272843f"
+      "hash": "caa6b00206"
     },
     "activity_template": {
       "file": "cfg_activity_template.json",
       "rows": 111,
-      "bytes": 53942,
-      "hash": "562969781d"
+      "bytes": 53952,
+      "hash": "9f6999c52b"
     },
     "activity_treasure": {
       "file": "cfg_activity_treasure.json",
@@ -68,7 +68,7 @@
       "file": "cfg_activity_treasure_especial.json",
       "rows": 22,
       "bytes": 2277,
-      "hash": "5d14ab9b33"
+      "hash": "6c1c4ea527"
     },
     "adventure_buff": {
       "file": "cfg_adventure_buff.json",
@@ -79,8 +79,8 @@
     "advert": {
       "file": "cfg_advert.json",
       "rows": 1,
-      "bytes": 186,
-      "hash": "2aedd8fde0"
+      "bytes": 189,
+      "hash": "e7d47786a5"
     },
     "arena_reward": {
       "file": "cfg_arena_reward.json",
@@ -96,9 +96,15 @@
     },
     "army": {
       "file": "cfg_army.json",
-      "rows": 3211,
-      "bytes": 266388,
-      "hash": "45f6e832dd"
+      "rows": 3171,
+      "bytes": 263087,
+      "hash": "61ea3d2774"
+    },
+    "army_formation": {
+      "file": "cfg_army_formation.json",
+      "rows": 307,
+      "bytes": 17700,
+      "hash": "dcdac98661"
     },
     "boost": {
       "file": "cfg_boost.json",
@@ -121,14 +127,14 @@
     "chapter": {
       "file": "cfg_chapter.json",
       "rows": 237,
-      "bytes": 32750,
-      "hash": "355f00ee46"
+      "bytes": 30375,
+      "hash": "f88d49f84a"
     },
     "chapter_reward": {
       "file": "cfg_chapter_reward.json",
       "rows": 408,
-      "bytes": 44609,
-      "hash": "6de7b2d457"
+      "bytes": 45125,
+      "hash": "023d7a2b4c"
     },
     "check_in": {
       "file": "cfg_check_in.json",
@@ -208,11 +214,17 @@
       "bytes": 171837,
       "hash": "dc5d906164"
     },
+    "enemy_template": {
+      "file": "cfg_enemy_template.json",
+      "rows": 753,
+      "bytes": 88998,
+      "hash": "f15c2c9545"
+    },
     "equipment": {
       "file": "cfg_equipment.json",
       "rows": 1776,
-      "bytes": 1222034,
-      "hash": "d05fc02f71"
+      "bytes": 1168439,
+      "hash": "ffcd4089cc"
     },
     "equipment_suit": {
       "file": "cfg_equipment_suit.json",
@@ -248,25 +260,25 @@
       "file": "cfg_function.json",
       "rows": 122,
       "bytes": 39495,
-      "hash": "04630ac870"
+      "hash": "282a8d3a83"
     },
     "gacha": {
       "file": "cfg_gacha.json",
-      "rows": 59,
-      "bytes": 28278,
-      "hash": "6aac114a0c"
+      "rows": 67,
+      "bytes": 32122,
+      "hash": "f84d315bb3"
     },
     "gacha_preview": {
       "file": "cfg_gacha_preview.json",
-      "rows": 239,
-      "bytes": 17296,
-      "hash": "0939ee90e8"
+      "rows": 241,
+      "bytes": 17442,
+      "hash": "a0b34a0b4e"
     },
     "gacha_store": {
       "file": "cfg_gacha_store.json",
       "rows": 249,
       "bytes": 33854,
-      "hash": "962953e7fb"
+      "hash": "94e3aa067c"
     },
     "gear_level": {
       "file": "cfg_gear_level.json",
@@ -320,7 +332,7 @@
       "file": "cfg_guild_tech.json",
       "rows": 9,
       "bytes": 1137,
-      "hash": "78d3ce9ff1"
+      "hash": "4e3357387b"
     },
     "guild_war_buff": {
       "file": "cfg_guild_war_buff.json",
@@ -336,9 +348,9 @@
     },
     "hero": {
       "file": "cfg_hero.json",
-      "rows": 84,
-      "bytes": 47298,
-      "hash": "07518e25da"
+      "rows": 85,
+      "bytes": 48131,
+      "hash": "1936c2ffc3"
     },
     "hero_friendship_exp": {
       "file": "cfg_hero_friendship_exp.json",
@@ -350,7 +362,7 @@
       "file": "cfg_hero_grade.json",
       "rows": 664,
       "bytes": 147454,
-      "hash": "bfe4843c7b"
+      "hash": "eb350e2379"
     },
     "hero_job": {
       "file": "cfg_hero_job.json",
@@ -360,15 +372,15 @@
     },
     "hero_level": {
       "file": "cfg_hero_level.json",
-      "rows": 110,
-      "bytes": 7053,
-      "hash": "7c867fdabb"
+      "rows": 150,
+      "bytes": 9875,
+      "hash": "a1c1783b22"
     },
     "hero_rank": {
       "file": "cfg_hero_rank.json",
-      "rows": 195,
-      "bytes": 25501,
-      "hash": "62ab7055b0"
+      "rows": 196,
+      "bytes": 25624,
+      "hash": "6c0cf8dc66"
     },
     "hero_star": {
       "file": "cfg_hero_star.json",
@@ -396,9 +408,9 @@
     },
     "hero_word": {
       "file": "cfg_hero_word.json",
-      "rows": 164,
-      "bytes": 14453,
-      "hash": "4f38974221"
+      "rows": 166,
+      "bytes": 14680,
+      "hash": "892238062d"
     },
     "homeland_building": {
       "file": "cfg_homeland_building.json",
@@ -420,15 +432,15 @@
     },
     "item": {
       "file": "cfg_item.json",
-      "rows": 2390,
-      "bytes": 822833,
-      "hash": "8d2b8cef82"
+      "rows": 2393,
+      "bytes": 823839,
+      "hash": "84d58b9a65"
     },
     "item_prov": {
       "file": "cfg_item_prov.json",
       "rows": 874,
       "bytes": 73087,
-      "hash": "a6595919cc"
+      "hash": "d96f6237c7"
     },
     "mail": {
       "file": "cfg_mail.json",
@@ -458,13 +470,13 @@
       "file": "cfg_pet.json",
       "rows": 28,
       "bytes": 3858,
-      "hash": "8f4c4c1aeb"
+      "hash": "94d894c9f2"
     },
     "pet_step": {
       "file": "cfg_pet_step.json",
       "rows": 112,
       "bytes": 25995,
-      "hash": "1a07d9b7ec"
+      "hash": "a5d92b5fcd"
     },
     "product": {
       "file": "cfg_product.json",
@@ -476,7 +488,7 @@
       "file": "cfg_quest.json",
       "rows": 566,
       "bytes": 238075,
-      "hash": "b177b78ef4"
+      "hash": "cfc140856b"
     },
     "quest_bounty": {
       "file": "cfg_quest_bounty.json",
@@ -529,8 +541,14 @@
     "raid": {
       "file": "cfg_raid.json",
       "rows": 1962,
-      "bytes": 962385,
-      "hash": "d0bdfd5594"
+      "bytes": 942589,
+      "hash": "87749bf550"
+    },
+    "raid_army": {
+      "file": "cfg_raid_army.json",
+      "rows": 3171,
+      "bytes": 263087,
+      "hash": "61ea3d2774"
     },
     "recommend": {
       "file": "cfg_recommend.json",
@@ -559,8 +577,8 @@
     "scene": {
       "file": "cfg_scene.json",
       "rows": 44,
-      "bytes": 7449,
-      "hash": "19053b415f"
+      "bytes": 7457,
+      "hash": "b02a0df33f"
     },
     "shop": {
       "file": "cfg_shop.json",
@@ -570,9 +588,9 @@
     },
     "shop_timed": {
       "file": "cfg_shop_timed.json",
-      "rows": 193,
-      "bytes": 63752,
-      "hash": "5a57dc60ac"
+      "rows": 208,
+      "bytes": 68780,
+      "hash": "8e4e59fd99"
     },
     "shop_timed_lottery": {
       "file": "cfg_shop_timed_lottery.json",
@@ -584,7 +602,7 @@
       "file": "cfg_shop_timed_series.json",
       "rows": 33,
       "bytes": 6255,
-      "hash": "d8b8bbc135"
+      "hash": "f7bb5f0c2a"
     },
     "shrine": {
       "file": "cfg_shrine.json",
@@ -606,15 +624,15 @@
     },
     "skill_active": {
       "file": "cfg_skill_active.json",
-      "rows": 747,
-      "bytes": 1042296,
-      "hash": "d724e9a138"
+      "rows": 750,
+      "bytes": 1046556,
+      "hash": "4bfdd39f8a"
     },
     "skill_active_buff": {
       "file": "cfg_skill_active_buff.json",
-      "rows": 441,
-      "bytes": 81458,
-      "hash": "ea0f221c7e"
+      "rows": 446,
+      "bytes": 82375,
+      "hash": "8543534345"
     },
     "skill_bond_level": {
       "file": "cfg_skill_bond_level.json",
@@ -624,9 +642,9 @@
     },
     "skill_buff": {
       "file": "cfg_skill_buff.json",
-      "rows": 109,
-      "bytes": 96820,
-      "hash": "2d7b709d48"
+      "rows": 111,
+      "bytes": 100860,
+      "hash": "29aa1559ac"
     },
     "skill_level": {
       "file": "cfg_skill_level.json",
@@ -636,9 +654,9 @@
     },
     "skill_passive": {
       "file": "cfg_skill_passive.json",
-      "rows": 279,
-      "bytes": 35569,
-      "hash": "55ebc9f858"
+      "rows": 281,
+      "bytes": 35859,
+      "hash": "5e6eff0a8b"
     },
     "skill_passive_attr": {
       "file": "cfg_skill_passive_attr.json",
@@ -648,15 +666,15 @@
     },
     "skill_passive_effect": {
       "file": "cfg_skill_passive_effect.json",
-      "rows": 1821,
-      "bytes": 585147,
-      "hash": "ad1d9f6a0a"
+      "rows": 1828,
+      "bytes": 587395,
+      "hash": "d3696eb458"
     },
     "skill_passive_item": {
       "file": "cfg_skill_passive_item.json",
-      "rows": 494,
-      "bytes": 101466,
-      "hash": "cdc770fca0"
+      "rows": 498,
+      "bytes": 102318,
+      "hash": "7260a64fce"
     },
     "smithy_decompose": {
       "file": "cfg_smithy_decompose.json",
@@ -691,8 +709,8 @@
     "steward_level": {
       "file": "cfg_steward_level.json",
       "rows": 400,
-      "bytes": 42947,
-      "hash": "ae746f7057"
+      "bytes": 42953,
+      "hash": "01924d7b10"
     },
     "strategy": {
       "file": "cfg_strategy.json",

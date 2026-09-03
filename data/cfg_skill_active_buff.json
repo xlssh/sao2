@@ -439,5 +439,10 @@
 {"recordId":444,"cfgSkillActiveId":3206,"cfgSkillBuffId":105,"useSkillTarget":true,"targetType":0,"targetNumber":0,"param":0,"levelParam":0,"ratio":0.55,"levelRatio":0.05,"lastTime":4},
 {"recordId":445,"cfgSkillActiveId":1207,"cfgSkillBuffId":101,"useSkillTarget":true,"targetType":0,"targetNumber":0,"param":0.1,"levelParam":0,"ratio":0.32,"levelRatio":0.02,"lastTime":2},
 {"recordId":446,"cfgSkillActiveId":2207,"cfgSkillBuffId":101,"useSkillTarget":true,"targetType":0,"targetNumber":0,"param":0.11,"levelParam":0.01,"ratio":1,"levelRatio":0,"lastTime":2},
-{"recordId":447,"cfgSkillActiveId":3207,"cfgSkillBuffId":301,"useSkillTarget":false,"targetType":4,"targetNumber":1,"param":0.25,"levelParam":0,"ratio":1,"levelRatio":0,"lastTime":3}
+{"recordId":447,"cfgSkillActiveId":3207,"cfgSkillBuffId":301,"useSkillTarget":false,"targetType":4,"targetNumber":1,"param":0.25,"levelParam":0,"ratio":1,"levelRatio":0,"lastTime":3},
+{"recordId":448,"cfgSkillActiveId":1208,"cfgSkillBuffId":113,"useSkillTarget":true,"targetType":0,"targetNumber":0,"param":0.1,"levelParam":0,"ratio":0.25,"levelRatio":0.05,"lastTime":2},
+{"recordId":449,"cfgSkillActiveId":2208,"cfgSkillBuffId":825,"useSkillTarget":false,"targetType":3,"targetNumber":9,"param":0,"levelParam":0,"ratio":1,"levelRatio":0,"lastTime":2},
+{"recordId":450,"cfgSkillActiveId":2208,"cfgSkillBuffId":301,"useSkillTarget":false,"targetType":3,"targetNumber":9,"param":0.35,"levelParam":0,"ratio":1,"levelRatio":0,"lastTime":2},
+{"recordId":451,"cfgSkillActiveId":2208,"cfgSkillBuffId":302,"useSkillTarget":false,"targetType":3,"targetNumber":9,"param":0.35,"levelParam":0,"ratio":1,"levelRatio":0,"lastTime":2},
+{"recordId":452,"cfgSkillActiveId":3208,"cfgSkillBuffId":804,"useSkillTarget":true,"targetType":0,"targetNumber":0,"param":1,"levelParam":0,"ratio":1,"levelRatio":0,"lastTime":2}
 ]
